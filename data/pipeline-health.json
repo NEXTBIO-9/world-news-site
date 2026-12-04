@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T17:21:59.197502+00:00",
+  "updated": "2026-12-04T18:23:13.331790+00:00",
   "scope": "data_file_presence_json_syntax_and_nonblocking_warnings",
   "dataset_count": 17,
   "warning_count": 1,
@@ -7,15 +7,15 @@
     {
       "dataset": "collection-publication-audit.json",
       "reason": "important_collected_articles_unpublished",
-      "count": 7
+      "count": 11
     }
   ],
   "datasets": {
     "articles.json": {
       "present": true,
       "valid_json": true,
-      "bytes": 895706,
-      "updated": "2026-12-04T16:57:43.626410+00:00"
+      "bytes": 895224,
+      "updated": "2026-12-04T17:58:22.446364+00:00"
     },
     "event-timelines.json": {
       "present": true,
@@ -32,26 +32,26 @@
     "weekly-report.json": {
       "present": true,
       "valid_json": true,
-      "bytes": 44963,
-      "updated": "2026-12-04T17:21:58.862492+00:00"
+      "bytes": 44382,
+      "updated": "2026-12-04T18:23:12.775475+00:00"
     },
     "evidence-index.json": {
       "present": true,
       "valid_json": true,
-      "bytes": 1026898,
-      "updated": "2026-12-04T17:21:58.668796+00:00"
+      "bytes": 1026083,
+      "updated": "2026-12-04T18:23:12.454430+00:00"
     },
     "geo-coverage.json": {
       "present": true,
       "valid_json": true,
-      "bytes": 138843,
-      "updated": "2026-12-04T17:21:58.709484+00:00"
+      "bytes": 138337,
+      "updated": "2026-12-04T18:23:12.522425+00:00"
     },
     "coverage-profiles.json": {
       "present": true,
       "valid_json": true,
-      "bytes": 362642,
-      "updated": "2026-12-04T17:21:58.734516+00:00"
+      "bytes": 362171,
+      "updated": "2026-12-04T18:23:12.564109+00:00"
     },
     "breaking-candidates.json": {
       "present": true,
@@ -62,14 +62,14 @@
     "historical-index.json": {
       "present": true,
       "valid_json": true,
-      "bytes": 2083178,
-      "updated": "2026-12-04T17:21:58.807134+00:00"
+      "bytes": 2084203,
+      "updated": "2026-12-04T18:23:12.684659+00:00"
     },
     "country-coverage-trends.json": {
       "present": true,
       "valid_json": true,
-      "bytes": 9959,
-      "updated": "2026-12-04T17:21:58.907262+00:00"
+      "bytes": 9958,
+      "updated": "2026-12-04T18:23:12.852473+00:00"
     },
     "specialized-indexes.json": {
       "present": true,
@@ -80,14 +80,14 @@
     "translation-quality.json": {
       "present": true,
       "valid_json": true,
-      "bytes": 677954,
-      "updated": "2026-12-04T17:21:58.970710+00:00"
+      "bytes": 677529,
+      "updated": "2026-12-04T18:23:12.954332+00:00"
     },
     "source-provenance.json": {
       "present": true,
       "valid_json": true,
-      "bytes": 561293,
-      "updated": "2026-12-04T17:21:59.009542+00:00"
+      "bytes": 560878,
+      "updated": "2026-12-04T18:23:13.018242+00:00"
     },
     "personalization-options.json": {
       "present": true,
@@ -98,14 +98,14 @@
     "publication-gaps.json": {
       "present": true,
       "valid_json": true,
-      "bytes": 329981,
-      "updated": "2026-12-04T17:21:59.060315+00:00"
+      "bytes": 330466,
+      "updated": "2026-12-04T18:23:13.103292+00:00"
     },
     "collection-publication-audit.json": {
       "present": true,
       "valid_json": true,
-      "bytes": 77947,
-      "updated": "2026-12-04T17:21:59.143525+00:00"
+      "bytes": 77691,
+      "updated": "2026-12-04T18:23:13.240478+00:00"
     },
     "cross-source-coverage.json": {
       "present": true,
@@ -117,13 +117,13 @@
   "publication_metrics": {
     "published_total": 1000,
     "pending_total": 600,
-    "pending_important": 111,
+    "pending_important": 109,
     "latest_collection": {
       "collected": 180,
-      "published": 51,
-      "pending": 92,
-      "not_in_current_queue": 37,
-      "important_unpublished": 7
+      "published": 52,
+      "pending": 88,
+      "not_in_current_queue": 40,
+      "important_unpublished": 11
     }
   }
 }
