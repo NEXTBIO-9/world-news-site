@@ -10,7 +10,7 @@ permissions:
   contents: write
   actions: read
 concurrency:
-  group: nextbio-news-pipeline
+  group: nextbio-summary-publication
   cancel-in-progress: false
 jobs:
   titles:
@@ -110,7 +110,7 @@ jobs:
     needs: titles
     if: ${{ needs.titles.result == 'success' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
         with:
@@ -191,8 +191,8 @@ jobs:
       - name: Translate new and cached excerpts to Korean
         if: steps.translate_gate.outputs.should_run == 'true'
         env:
-          SUMMARY_KO_LIMIT: '100'
-          SUMMARY_KO_BUDGET: '1200'
+          SUMMARY_KO_LIMIT: '120'
+          SUMMARY_KO_BUDGET: '1800'
           HF_HUB_DISABLE_TELEMETRY: '1'
         run: python scripts/translate_article_summaries.py
       - name: Create recovery snapshot before publishing
