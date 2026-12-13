@@ -3,13 +3,13 @@ name: Update news feed
 on:
   workflow_dispatch:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '*/15 * * * *'
 
 permissions:
   contents: read
 
 concurrency:
-  group: nextbio-news-pipeline
+  group: nextbio-collection
   cancel-in-progress: false
 
 jobs:
