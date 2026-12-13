@@ -3,7 +3,8 @@ name: Update news feed
 on:
   workflow_dispatch:
   schedule:
-    - cron: '*/30 * * * *'
+    # Avoid GitHub's busiest top-of-hour schedule windows; keep a 30-minute cadence.
+    - cron: '13,43 * * * *'
 
 permissions:
   contents: read
