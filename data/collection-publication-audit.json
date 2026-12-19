@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-19T20:48:44.588436+00:00",
+  "updated": "2026-12-19T23:52:32.696506+00:00",
   "scope": "latest_collected_batch_compared_to_published_and_pending_urls",
   "disclaimer": "Not-in-queue does not prove data loss: age limits, duplicate handling, failed summaries and publication caps can explain differences.",
   "collected_unique_urls": 180,
   "counts": {
-    "important_unpublished": 18,
-    "not_in_current_queue": 33,
-    "pending": 16,
-    "published": 131
+    "important_unpublished": 21,
+    "not_in_current_queue": 38,
+    "pending": 15,
+    "published": 127
   },
   "important_unpublished_by_state": {
-    "not_in_current_queue": 9,
+    "not_in_current_queue": 12,
     "pending": 9
   },
   "important_unpublished_by_reason": {
-    "source_blocked": 8,
-    "repeated_extraction_failure": 1,
+    "source_blocked": 9,
+    "repeated_extraction_failure": 3,
     "in_retry_queue": 9
   },
   "blocked_important_rss_candidates": 0,
@@ -26,6 +26,14 @@
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DYl9aOEVKbzFmd01yM2pRbDk4M0Zmd1J1aXFJSU1sV0VCRlJhWTNzNEZhcXJRNDA3RDlxWmxjRnJCTHp0Nk9WQ0xNc2ZQYnJ5UTRqM0pCdWtHZw?oc=5",
+      "title": "中 외교 수장 \"美中, 경제·무역 협의 계속\"...휴전은 함구",
+      "important": true,
+      "state": "not_in_current_queue",
+      "reason": "repeated_extraction_failure",
       "rss_fallback_candidate": false
     },
     {
@@ -45,6 +53,14 @@
       "rss_fallback_candidate": false
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUGdzMGFmMWx2V2tmTjlNQkprS0xwTXpXZE9ldTRFV0ZIYUN3al9DdEhBZnJzUEN1cnhZTDlCOTZXSWlJSlpXaHhiajdqWXFpdmtpNmZRVDZ0Ymx3elRhb3dRTzVmM1JBcUt5SjktS2wyNklicGZVdnFOal83S014UEs3VWt3QzVa?oc=5",
+      "title": "FDA Approves First Multi-Cancer Blood Test Galleri",
+      "important": true,
+      "state": "not_in_current_queue",
+      "reason": "repeated_extraction_failure",
+      "rss_fallback_candidate": false
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGNMMmE5dzliQmU1b0YycE56ek1BeTF1MWdIbkh5akZFc1h4aVdVVWFQWnF4YWtFWjFTZmVBOFFGMEEtQXFSZVJOTmtmR2NrT1J4and6MjVMMlh6NXlxN3pEbXE5M2MzeDkzRU5vcFBxNWZiRW5CS3N6LWk3eUFOX21CMjVWMHBmQkRWb29NZm9tbTZPaDUyZzlPNA?oc=5",
       "title": "CDC ends its probe into Salmonella outbreak linked to raw oysters",
       "important": true,
@@ -53,8 +69,8 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDdFQmF5LUhBNEIwblBIeGV4RFVOdXRjZjBrNzhtRTh3NjdpUkVoaVdzV0FHRFpTOFRnb0Nwa25MaUhnV2Y4QkNSV2R0YWN5aWpjYkZWX1dCRURFSGxFQmNRcU10eWhjYkg5VFRnYXZ4Z2FMc1JpTTZ1SHZlQ0R4aUR0UEdhTFBSakRsVmFvRnRwS2hHdnRkMk9DS3haZG9YZGQ3Qnc5eGRZQ05D?oc=5",
-      "title": "Egypt central bank holds rates steady as inflation accelerates",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSmszNWNadm9rRVVHY0l5VURRWlAzU0N4Nm1QR3I5Q1g3ZFhTMzNHREJIVVd0ZEVSSmEzbGtkM2U4bUp0UVY5UTBlNUEzQnd0azRmS3VYVC1LM3lxaWUxdXhkb0hMZWNWTU5UdUw2bzQwVzZlWXhicGVZYkcwRUIybkpybFI2YU5XbE5QZk9MRDJlZ212OEZtMndOS0JObk1YeDZCVmxkWWPSAa4BQVVfeXFMUHRFSVZudDhNVVUxcDQ2TU52Uzg5UTJpYjdOdFhodE4yRnBjSE0tbzY3M2trLXUtVlpPWko5emo3eEFvZmYtTlkxUzRGVHlhakNSVl8tZTdBbHlwYmN6Q09EcnExMGRhMGhCZ29FLUk4MUF3ZWc2YzBLYjB5a29JbDloZjFpMndORG5VeVpBY1N1VF90UHFXdkNjMWZpXzJNRFBxcmhfRGhSWENGQ0Z3?oc=5",
+      "title": "Earthquake in Japan: why authorities keep the alert for a week",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -71,6 +87,14 @@
     {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR2EwZWIyclI4LVh0cTREUGtxbE1zWDNjQ0lEMV9DQXA5dExLYlF1UkdLMFZ6WXFoTmdnVkEwcjRaNW0zV29uamQySGZsRWgwRFNTSURVSWR5Y0VXQXFvMFRtY3I5Ul82aUlPdk9MWDdVRFRWVWNpUWlRLUdSWTEteV9RZFRQWEZtN1M4ZzZuWlE5V3hQTUt3MXVENmphX1BiUVFVZ2V3dGN1anc0NGs2RjZB?oc=5",
       "title": "BMKG Prepares for Extreme Weather, Earthquake over Holidays",
+      "important": true,
+      "state": "not_in_current_queue",
+      "reason": "source_blocked",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN1o2M3U4SlI5VTI2MENHcV9ZYkZybWhNRlRRRjJtRTZwT01Ec09NVG9Na1lIU01uRlZFSVl2ak4wckdRend2aXlvY3ZSWnRQWU1YU05tYXB4M0pta0FvTEFxNHgyeWo3bHMxTW5SS1MzUmt0OE1OQkRFUW04VDIyUzRncHdxVVV3Q3ByTU1oRHROa0t2eVdMRU9nY3REenBfdFIyOTNobEp1VlhiNlc1ZnU1X1R0dw?oc=5",
+      "title": "AI boom fuels stronger Dutch economic growth, central bank says",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -103,6 +127,14 @@
       "rss_fallback_candidate": false
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DYl9aOEVKbzFmd01yM2pRbDk4M0Zmd1J1aXFJSU1sV0VCRlJhWTNzNEZhcXJRNDA3RDlxWmxjRnJCTHp0Nk9WQ0xNc2ZQYnJ5UTRqM0pCdWtHZw?oc=5",
+      "title": "中 외교 수장 \"美中, 경제·무역 협의 계속\"...휴전은 함구",
+      "important": true,
+      "state": "not_in_current_queue",
+      "reason": "repeated_extraction_failure",
+      "rss_fallback_candidate": false
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNR3d3VXNkU21EQ3ZTVmRPS1JZbkgzTV9lWkkwRV8yb3lWV3hocWNGcERvdFdJSjY3d1hKekdDZmpQb25QRTc1YmlTUkJjdS11eGNWR195eXFhUlhVVzNRRTNGSnQycFlUd2ZZcS1GTGNWaTRwZUZOclZnYlYtbmM?oc=5",
       "title": "FDA 심사관 출신 영입… 국가임상시험지원재단, 신약 개발 지원 강화",
       "important": true,
@@ -119,6 +151,14 @@
       "rss_fallback_candidate": false
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUGdzMGFmMWx2V2tmTjlNQkprS0xwTXpXZE9ldTRFV0ZIYUN3al9DdEhBZnJzUEN1cnhZTDlCOTZXSWlJSlpXaHhiajdqWXFpdmtpNmZRVDZ0Ymx3elRhb3dRTzVmM1JBcUt5SjktS2wyNklicGZVdnFOal83S014UEs3VWt3QzVa?oc=5",
+      "title": "FDA Approves First Multi-Cancer Blood Test Galleri",
+      "important": true,
+      "state": "not_in_current_queue",
+      "reason": "repeated_extraction_failure",
+      "rss_fallback_candidate": false
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGNMMmE5dzliQmU1b0YycE56ek1BeTF1MWdIbkh5akZFc1h4aVdVVWFQWnF4YWtFWjFTZmVBOFFGMEEtQXFSZVJOTmtmR2NrT1J4and6MjVMMlh6NXlxN3pEbXE5M2MzeDkzRU5vcFBxNWZiRW5CS3N6LWk3eUFOX21CMjVWMHBmQkRWb29NZm9tbTZPaDUyZzlPNA?oc=5",
       "title": "CDC ends its probe into Salmonella outbreak linked to raw oysters",
       "important": true,
@@ -127,8 +167,8 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDdFQmF5LUhBNEIwblBIeGV4RFVOdXRjZjBrNzhtRTh3NjdpUkVoaVdzV0FHRFpTOFRnb0Nwa25MaUhnV2Y4QkNSV2R0YWN5aWpjYkZWX1dCRURFSGxFQmNRcU10eWhjYkg5VFRnYXZ4Z2FMc1JpTTZ1SHZlQ0R4aUR0UEdhTFBSakRsVmFvRnRwS2hHdnRkMk9DS3haZG9YZGQ3Qnc5eGRZQ05D?oc=5",
-      "title": "Egypt central bank holds rates steady as inflation accelerates",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSmszNWNadm9rRVVHY0l5VURRWlAzU0N4Nm1QR3I5Q1g3ZFhTMzNHREJIVVd0ZEVSSmEzbGtkM2U4bUp0UVY5UTBlNUEzQnd0azRmS3VYVC1LM3lxaWUxdXhkb0hMZWNWTU5UdUw2bzQwVzZlWXhicGVZYkcwRUIybkpybFI2YU5XbE5QZk9MRDJlZ212OEZtMndOS0JObk1YeDZCVmxkWWPSAa4BQVVfeXFMUHRFSVZudDhNVVUxcDQ2TU52Uzg5UTJpYjdOdFhodE4yRnBjSE0tbzY3M2trLXUtVlpPWko5emo3eEFvZmYtTlkxUzRGVHlhakNSVl8tZTdBbHlwYmN6Q09EcnExMGRhMGhCZ29FLUk4MUF3ZWc2YzBLYjB5a29JbDloZjFpMndORG5VeVpBY1N1VF90UHFXdkNjMWZpXzJNRFBxcmhfRGhSWENGQ0Z3?oc=5",
+      "title": "Earthquake in Japan: why authorities keep the alert for a week",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -145,6 +185,14 @@
     {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR2EwZWIyclI4LVh0cTREUGtxbE1zWDNjQ0lEMV9DQXA5dExLYlF1UkdLMFZ6WXFoTmdnVkEwcjRaNW0zV29uamQySGZsRWgwRFNTSURVSWR5Y0VXQXFvMFRtY3I5Ul82aUlPdk9MWDdVRFRWVWNpUWlRLUdSWTEteV9RZFRQWEZtN1M4ZzZuWlE5V3hQTUt3MXVENmphX1BiUVFVZ2V3dGN1anc0NGs2RjZB?oc=5",
       "title": "BMKG Prepares for Extreme Weather, Earthquake over Holidays",
+      "important": true,
+      "state": "not_in_current_queue",
+      "reason": "source_blocked",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN1o2M3U4SlI5VTI2MENHcV9ZYkZybWhNRlRRRjJtRTZwT01Ec09NVG9Na1lIU01uRlZFSVl2ak4wckdRend2aXlvY3ZSWnRQWU1YU05tYXB4M0pta0FvTEFxNHgyeWo3bHMxTW5SS1MzUmt0OE1OQkRFUW04VDIyUzRncHdxVVV3Q3ByTU1oRHROa0t2eVdMRU9nY3REenBfdFIyOTNobEp1VlhiNlc1ZnU1X1R0dw?oc=5",
+      "title": "AI boom fuels stronger Dutch economic growth, central bank says",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -175,7 +223,7 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU0xPVHllSVVNVmlBZ2lCc1RUQTR5VEVkWjFBbVl0V1Rta3dDMnc4UlRUZEtScUZXV0paWkItamtOTEtuWE1Ec0taNjZNSlpaMnFXMUJiNWJUMzhmU2RjQV81TFRNQmZIQWI0WEVmOVlpV2xLUFlqSUpwdmNMU0V6NzJTTDZhdjBWNE9uVQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTTFnR2lMR0ZlZTRYZlpQVXV1UTVwOWRYVmxaUm9MbTg0a2lTSXQ2WTEtNXk2OXZUVEp5YWFaZVF0VVEtV3RwQVJPMzJqTzFiQl94Qlg5QkREX0JWUGwtblNPbzFkcU10ZzJsNDllZmpSTXdjM1laS2JnSWw5SWUtTERLQm1VUUR1ZkZJTQ?oc=5",
       "title": "No chance of 'Christmas ceasefire' claims Russia as Putin bombards Ukraine",
       "important": true,
       "state": "pending",
@@ -287,6 +335,14 @@
       "rss_fallback_candidate": false
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xaURfVV9HV2UwYXN6YVpVMVc2YTM5MWZ5YzY4a2ZvWHVzbjVpVmtVdTlFZHlJMTBGZUpreFdaM1JETzRrLVhqcTMtUXgxcHozVHdjX1dZTDRQWkNFSnBlVXNpNFJqX2FrY2dnYnRHdHFNMzlr?oc=5",
+      "title": "President seeks investment from Finland, Guatemala, Ireland",
+      "important": false,
+      "state": "not_in_current_queue",
+      "reason": "source_blocked",
+      "rss_fallback_candidate": false
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01dXd0TWswWTFCdTFweXcyN2FNWTYxNnFCcFVyQms4X2JYU0l0OWFPUEZsOWJlZ2NWR2oyMU9DVWlINVBQbWhmQmJYdFVqay14Nk8weDNKc24zY0Uya1J1WEh3YkpabFN1UkpycG9QZnZQbVlXV0tNNHVLLXBtdw?oc=5",
       "title": "United States congratulates Khalilur on election as UNGA president",
       "important": false,
@@ -345,6 +401,14 @@
     {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMnU3S1hsTDJIWjRNTmVod1ppVnhlVEhRc1BhTnFXVE5rd25naFNESkxJcHU2cnVrLTRzTTVhQ3pLTGdORV9KeGNPVU1jMjFnR2VPT0o3VzJRcFBrajlYdGppYVBlSktGdTlNN1pvckVIRFZzS2stNm0tNDAwTmZQNjVpUlltTlpiSjFZenJXRjhhcXdZUVhnVXZMQzFJLUIxZVVTemFNOXZQQQ?oc=5",
       "title": "Brazil's Fiscal Choices and Election Mandate Shape 2027 Policy Debate",
+      "important": false,
+      "state": "not_in_current_queue",
+      "reason": "source_blocked",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbloyUjlORHJnUU5NRHRrcWpET2RxLXppRTRyMU9fX0lvaVp4ODBrNUg4aHVLMkV0YjNoTm9FVmt6TExMWllyWTdhQ1pPUVBPN3l4VE9XNXd6N012THl0YzNZa2VCaGdJQnk1djBfMnpya3BIdUhULVgtYjZTZmFDT0hZcHAteEhOWm1oUUZDUXBPaGJuQm9jUC1wMHFHOVVUMmZpOGt2TGgwQQ?oc=5",
+      "title": "Several dead and many missing after floods in Ecuador",
       "important": false,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -465,14 +529,6 @@
     {
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oZThZQ3gtSmtxenhXTUVWMXFYVVBtbVA5eldISlpZRnBLb3JWZEIwSmNSRXNqOURRQnRNbFg1UktMVzdDSjVoMVFTZVY0dGhaTzZ6aklObGxTWWVmWEduTUR3?oc=5",
       "title": "Taiwan Semiconductor Surges on Multi-Billion U.S. Expansion",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxQU0FfbFZjc0tud1J5V0VxeWVfRktOTTRhRmFsQWxPSUpyYTFWN19hMkU0QUVld1NmMlJ3cG5BVUd2TVZsRUdFT0pGaTBNZmZpMzdyV2gxMFhMc25mVmxKM19kOVRENUV5Z2hKWm15RE9TTzRTcmdqTGhIRU1iRmNjeFVjX2RQTjFYSTJZZWtnRUhSYkZWOS0zOXFCMTk5akhHaFYyTEVCMGw0TU9DSnhnNTMwOXFlSE5BOHhOWTk4RlduTk5aa19PWEZnMlRGdS1YbDZraUo1dlVPUDlDZ2plTkZNWmU4cWRldVdvODRRZGRvUXBCeV8tQmZlYXQzX21BNklXRU1oUTFxNzhMS0lVbjlZMW1KM3Bia3JLMnMtRVN1bHhINXVCOUhlcDBSX285elk4UzFkOVcxbUd5Ry1XSXAtUWlnNldJeFI2SjlkZUxqYjVOTWJfS0d0SVprb2J4TDNxTkhrbjUzeXV5N3dSUnBQZXRmOEtmMnJ5dEliejFwNk9VSVZDcWRqYmJYQ29MUHJudm5VRnVMUTI3?oc=5",
-      "title": "Don Beyer Accuses Trump Administration Of Ending Sudanese Refugee Protections “Purely Because Of Racism” — Condemns TPS Termination As Civil War Continues And State Department Warns Americans “Do Not Travel To Sudan For Any Reason”",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
