@@ -1,36 +1,44 @@
 {
-  "updated": "2026-12-31T03:36:57.676762+00:00",
+  "updated": "2026-12-31T11:22:06.928968+00:00",
   "scope": "latest_collected_batch_compared_to_published_and_pending_urls",
   "disclaimer": "Not-in-queue does not prove data loss: age limits, duplicate handling, failed summaries and publication caps can explain differences.",
   "collected_unique_urls": 180,
   "counts": {
-    "important_unpublished": 29,
-    "not_in_current_queue": 42,
-    "pending": 81,
-    "published": 57
+    "important_unpublished": 32,
+    "not_in_current_queue": 41,
+    "pending": 76,
+    "published": 63
   },
   "important_unpublished_by_state": {
     "not_in_current_queue": 22,
-    "pending": 7
+    "pending": 10
   },
   "important_unpublished_by_reason": {
-    "source_blocked": 19,
-    "repeated_extraction_failure": 3,
-    "in_retry_queue": 7
+    "source_blocked": 20,
+    "repeated_extraction_failure": 2,
+    "in_retry_queue": 10
   },
   "blocked_important_rss_candidates": 0,
   "important_requires_review": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xM1ZVQkhQeTJnbTVGSThKZFFEa2dqWkRGQmkybXNONGNtOU9wV1lRSHFaSDlwbGFDZl83TG1Xcld2d0ZpTzlwQk5qTDFERnkzNHN4OVoyb0RyQQ?oc=5",
-      "title": "JW중외제약, 비만 신약 ‘보팡글루타이드’ 국내 3상 임상시험계획 승인",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONGxQOG44ZGpQV0tXNzRQMmVXWThYcTZXSWk0MGx3S1dVdTBaZmZrVV9QZHIwN3VLY1RWZVJ2V1Q1OG9pQ3J6aVdpVXIxSEtOWWdfXzh2Y1lKNHczQ0lMRjFQMUJiY3htbFZHNmdyS3VxSFR6QzdkbjdWUVNjdVNweFc3NFY2MEFBbmJjOTJSRUVBREkyRXFfVEFsRGVrQ2dBd18ta1NCaUh4SjFoamJIRldfS0RTRDdMYjVkaUhWVXZSWXI2eXhWcjExdm1OaXlldmc?oc=5",
+      "title": "New Year ceasefire between Russia and Ukraine takes effect - after two sides exchange prisoners of war",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlLUZSVWt0R3QwOVg1OENhbGZKXzBFbVk4Wi1kVGdvay1zRDN4Z2ZralpEZzVCV1N5Z2JUcUpYWFU1d3hLUThZVUxuN1JoTl9rLXJGMlhmT3o0NmdqR2c?oc=5",
-      "title": "Israel-Hamas War (Gaza Conflict) | Explanation, Summary, Ceasefire, Casualties, & Map",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUjA4UWs5d19TdXUtNEdReXduNXNvdnBpaDUxVVhJenJGb3F3YnFPUGtXUUNaTFRFaTB3M2pONWNLYWZuOUxYNWV4UXI5cXJDLVRpTmNIQ0QwT0d5ZGd6VVlIRDctN0YtdnhfQXdsbTNFN1hLcGQ3eWtlWVE5QnZxa016V1UwcU1ZeVg2Slpmd3pPLWJfRzJKSGxIT0dtem9OVHlHUXZUa1FFRFBWclA2UkNocmlGUV93cDViNk1wYTd4Ul9WdWlfS2luQi1saVJIQVk5RWlFcUNkRWgwQ2h3?oc=5",
+      "title": "The \"silent pandemic\" that threatens humanity: Antibiotic-resistant bacteria are putting modern medicine at risk",
+      "important": true,
+      "state": "not_in_current_queue",
+      "reason": "source_blocked",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xM1ZVQkhQeTJnbTVGSThKZFFEa2dqWkRGQmkybXNONGNtOU9wV1lRSHFaSDlwbGFDZl83TG1Xcld2d0ZpTzlwQk5qTDFERnkzNHN4OVoyb0RyQQ?oc=5",
+      "title": "JW중외제약, 비만 신약 ‘보팡글루타이드’ 국내 3상 임상시험계획 승인",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -42,14 +50,6 @@
       "important": true,
       "state": "not_in_current_queue",
       "reason": "repeated_extraction_failure",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQOTM3czJSejhaS2U2QWpNalNzMHlZQVEtWGtqX3l6UnNCTDlxTURVeHpFN18zdHN3emVXOG9TcXp6c3cwdTRoMDlwQ0lNdVA0ZERBSXpxamQ1cDhWMjgtbUFPZzlyRnBjQ0lFRlk5cXA4VVowZjdvTl8xT1FpZnZHV2FWeGNPVHdSTmgwQTI3TS1xTWZ3b0NER2R2MlozYmFwY3djVTlFWl9vUi00VnJDb0RGQVRBSjdIQm5PN3pCMFg2emM1ajNBZUV6djc0ZEwtUEw3UkNTT25FUjRjZmFYNXhVMFI3YnRIWHhRcFpQc3hSY2NyWFFvUnVlV2JQTnc?oc=5",
-      "title": "Russia Unleashes Massive Missile and Drone Barrage on Ukraine Ahead of New Year Ceasefire; Eight Regions Hit by Power Outages",
-      "important": true,
-      "state": "not_in_current_queue",
-      "reason": "source_blocked",
       "rss_fallback_candidate": false
     },
     {
@@ -69,6 +69,14 @@
       "rss_fallback_candidate": false
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVkM2amIzemVXLWc1OFM3Z0xfbXRXTVR5NHlxdTBnMlVEWndJSWdSRjRGcVRscFBmMVhKVEduUDdibURzRlJBMW1EM1pEWU5pcUZjUVdGUU1JdGsxa294SDdlMDM0RVlJdFdhRzFoZXdiNzVGSXBLWk9YQktUQnZEWDlzTGVXWldCcUHSAY8BQVVfeXFMTnNDTmE5UF9RVUtBNFRHUnAzU2w1azFuRDVNVXJQdEtpWHA2ZWxXVGdXV0l0N1ZFZ1dLNHFsYzdHVEcyWHJZN3dMMUV4T0N4SlYyZXozd2lVZGFuNHc4UnZsQjhaQzZLVGs0Qk9NYW10YjFndWgxdV9ZMkRUQ0xtVGh5cTZqNkt6dEkxUTI0dzQ?oc=5",
+      "title": "China’s Taiwan invasion threat: Is the US ready for war?",
+      "important": true,
+      "state": "not_in_current_queue",
+      "reason": "source_blocked",
+      "rss_fallback_candidate": false
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlRYX2xSZExISmNxY2ZqUUVLdGZKZnJNRFUyMFpwOGVkRFIteGsyX1g0MUhvYkVDb0VPRkJaZFlMU01Eb2lpQ2dmNVBHUVEwV041WkJuNzg5Wm14amJWajJjQkVHWmJtSUh5ZWh0S0hwVUdVM3FRYmQ3OTF4TnNERW1HdDRLblJSbjVlRDZn?oc=5",
       "title": "임상시험 준비부터 해외 진출까지… ‘신약 개발’ 길목마다 지원한다",
       "important": true,
@@ -77,24 +85,8 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjRmSlA2THBqT1pIaHd4bkJJUWdmTTNyU09XX3FCLTBsa3hFZnRKVVIzeUtLUVVfSDU1R0c1Q1BUc0lpSWgwX0Q0M2tpYWpPWmVGTmV6b0xUWl9WUG1Jd0E3M0E3bjNCcU5HXzZ2YzQzaGVaX0RVd1NCVDZtYzd1VUE2aTR5ZWprR1FzZU9ReUpkZW9ZNEZKVnNqQmNsck16M1Q4?oc=5",
-      "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefire",
-      "important": true,
-      "state": "not_in_current_queue",
-      "reason": "source_blocked",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObjFDSFIzbmV2NzREX2F5QlU0NUYxbDRJa3dzbTVoRHczR1NWSy0weXhPLUxELVFXcFFVS3QwLXdQZG44T1R0dXF0V1d1ejdTWHliblBQYmZqeUxJblBhbWZKeGtQZjItSEZlWFRTYTNfZmJlNUJwZVBOT1g5LWtZSnc4dGtyOXB3dnNjRkYxTW5zd2JMUm1EVmEyMEUwTTIzN2N3Vno2dVg?oc=5",
-      "title": "Dak Lak increases vaccine coverage, preventing the risk of measles outbreaks",
-      "important": true,
-      "state": "not_in_current_queue",
-      "reason": "repeated_extraction_failure",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaG12RlNYWWtwck5WZEpmal9xTTMzdVh0eDRGVF83ekU5Sy0xcGtrZVJPRVVZYzZZSG5OaVFDUWZ6ck00b2hJNFQyTy12MERJZzBrZ0VpaUwxUGtiR01hdWZmd3U3WlhFTXVhMEpBQjBZZU9JWnJDNUhOZE5iNU9tSVVjcE11RFluc0Z1ZEs5VU80UFBIb2w5dVl0UmtSZUo5NTZDYmFZTkdBQQ?oc=5",
-      "title": "Russia-Ukraine New Year Ceasefire Takes Effect: What We Know",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeEZacUEwaVdyeTlNdzFJRkFEaGpxcEpvRm1CWFI5OTYyVGFiLWxTS21OMUFxS3RUMmtUQjBBMGNHVy1kTDFUc3FkeTNuZkNFTmt6N2I3b3VzSjdpdUhZa0ZUWlZpM2g1M0E3cGg5Z1NEcmU1RURzSVctX3RGZGpyZm5NZTc3UkRyOVJPOHpPOXJtNWFw0gGaAUFVX3lxTE9BSUZubHl0QjctM3l1UzVwanFoMXZSSVltOWlOVHV6NEdSbXlJZFZUcXpaNEY5bXVuRTJoNWZJcTVwbGY1SUxDWlI2R29fQ2daeUN3a3ZzTUUxR1ZGT2o3cDRSZGtUODNBUTVpV1Z1VTlZazBvcTRJcWhBWlJBVFhmcEZ4Sll3REU2M1h3NDNVU0pzLThNNml1Nmc?oc=5",
+      "title": "Inside the race to stop the world's 'hidden pandemic' as killer superbugs on the rise",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -109,16 +101,32 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVndzaWkzSHNRQTh1YUtKaWtfQ2daR0JZczlHbkZmeGdwX3drX3JNcS15T1JraV9GbEFoOE54NmswNGpScDZBekpoZW9EdmNWWWVSZWVrbFRwMGFQVk40UTRiM1pELWtFdEFsTTVJMWkxN2l5Z3pmQ2RBUVhRd3hVUTMzRmNMMVNSaHRXWVk5STFTRVJ0WG9pMFFnSndJbjFiWDRZZ3pyZU1jY3M?oc=5",
-      "title": "Gaza war death toll hits 75,000 despite year-old ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFl1MDY3Z2k1R2d6NERrS3dVRXk4ODRxZ1o1WGFNZV90TjJQdHpHaV9BWFc1T3BqZmNJNnlrZmVaS1R1Qnh3SmJ4N2xSS0w0d3BEb2otNGRueW9ZZmFQcERSdEkzZld4UWVpMlRMcTk5LVh5Mzc3WTc4RVF4NDBaYkpobkxjcTNmODVIOFZ5bjlpLUlJbzFfcnJUalJBVTBoWFZUOURVUHdPSEJQ?oc=5",
+      "title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFl1MDY3Z2k1R2d6NERrS3dVRXk4ODRxZ1o1WGFNZV90TjJQdHpHaV9BWFc1T3BqZmNJNnlrZmVaS1R1Qnh3SmJ4N2xSS0w0d3BEb2otNGRueW9ZZmFQcERSdEkzZld4UWVpMlRMcTk5LVh5Mzc3WTc4RVF4NDBaYkpobkxjcTNmODVIOFZ5bjlpLUlJbzFfcnJUalJBVTBoWFZUOURVUHdPSEJQ?oc=5",
-      "title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdi1jc2I3N3M3cktJVW9tM214ZW5XYjBObjNzdlA4UlR5UFBaUVFFRGdyb1pmc3RmbXZiT2xyYnZDejR0MVhqWGYzb3BnWUdKWFIxSlg3ZEFDTktHclBUNkdDd1IweEZlUmZvM1dkSUxFVE1DenJpb1NwRTF3bHA3VnlicWxQVWF1ODlGaGotSkswRUJCSW9semFPbXk3RDNhNEIxNGx1ZmswWFkxS2U4?oc=5",
+      "title": "New Year’s ceasefire between Russia and Ukraine comes into effect",
+      "important": true,
+      "state": "not_in_current_queue",
+      "reason": "source_blocked",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQVlqZHpTaUVfYUxuTmgtNXNmclB6NVdvNDJTNmZjWVIzOUdOM2tSNl83QWM0eEl6eGxMRjdOczlRYUVsalFTejBmRHJOSHZlVlY5Ul9FZlRib1AtV3V4Q1NYNVJYMldpOFJsN0lIRTZ5cWNHbmxVODJwUmRzRUFNTjJMRVNfZlhWTkFPTlVqTVVoWTBmQUNsemN3S3dOc3p1WkxwNVJhUTFBZzZDLVc0aw?oc=5",
+      "title": "Java Earthquake: Strong Offshore Quake Damages Buildings, No Tsunami Threat",
+      "important": true,
+      "state": "not_in_current_queue",
+      "reason": "source_blocked",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMzBIQmd1LW9hYm9vTjl5T3Z6TGE0dTBfSktmTTN3ZmxRZnQtUHhubHVoVkVTclRldlJvYXRrbEk4MXdDWGE5c3RDdFBNNV9EYUhUc3ozN1BIeUl0QjRsS3RuYUlfLWxMaExEU2YyalhxbTJZZkYwMGM1OFZVemh1X05TcUJPNk9NaEhOcmNmdno5YmpwNWVLeERvQmZyeDJRQ2RLcUM0QThUQnBTWlF0a0F30gG3AUFVX3lxTE8zOG5ZTWNhZ2xqY1psZTNiRTFPUTZFbVpfM05weUpqc2dEUlV2cThtVm82RXFOQ1d6SmI0OHQ2N3FFTy14YVZibXlWUVFOWkZvaEtTMHBBYUtjZkwzZ0NfMzIyVzd3OWwtVTFPOEw3RGJpMUFLb0stNWJwOVZkSXlMLUhSZU1UdEVOS1ZuLXdUUEJRVEF1VUxkc1JXbVdUX2xnZ3FWQ3B0RFBKR2JfNVpsWTIxYzIycw?oc=5",
+      "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -149,16 +157,16 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
-      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNV9tNmtQRjRaZUlLbE5TWk13Mk9DeDF3d3VyUzBfd2lJUEFCTDhfZ2RuVFVTVFd5b2hOdjk4cDVtVVZ1Y000ams1UFRycER0WmktM1FZUzZackhuWEFVYzIxR3h2VkRWVFVsYUYtVFI1NmZXTUtQTVdCODhwWGZ1STBpUUQ0b2pZMDl4c1hBbXNwVC1adWRIOFNrWnFqQXU2eVZwS2I4N1dhbVhZeWNWZm95eWM4ZnFT?oc=5",
+      "title": "Earthquake Today: Magnitude 6.1 Quake Off Java, Indonesia, Reportedly Felt in Bali, No Tsunami Threat",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNXpLamhmbEttalMwMzUxYk5MQVhPZTRUYWc4ZE1sUU5Ocjl1R3ZGbkZqbV9VUEI0Zld5c0lmY0NWa1RGWEYzM1BYeUhucDB0RHZGdmVta1o0aFZ6REtMRklPU3RXTVdWRHF5R2RYbWVJWjZRT0U4Vlg2eEhkLUpBSUhYVkFVRVpEZlhlLV9idDlNekVsdWNFV0lwU3NQbFU5eTEwT2tQZzZmRGZnei1DUXExbzVGaER6N3dmSw?oc=5",
-      "title": "Zelensky warns Russia planning massive attack before New Year ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
+      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -175,14 +183,6 @@
     {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW1aOGprV3JlVGlsdkpla0h5Y043SUFhTWt6Mk1jdzJBWEpTX2NMQnJHRnV1VWNjdjBDMmVSRXlNMlV2M1prN2h2ek5RQXRDRnZ2cE45dllFeURNQjhpcTlMVm1aVEc2RWEtOEFVMmljenFnc0l5UmNIRFRmbnFCTzVhdUM0aXJCVXBtMUhhMFNJdm0xRnVQWWE1dlFYczF5NG9IZjlOYk5WMHp3Q2NMa09UWGxNd0hDMUw0c01TUy0?oc=5",
       "title": "Ukraine war briefing: Russian airstrikes hit Kyiv ahead of New Year ceasefire",
-      "important": true,
-      "state": "not_in_current_queue",
-      "reason": "source_blocked",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQzJxQ1Y5WmtIMENFQ1NZMjdiTXI0ZGIzdWhfSkJxT0NmbjBDWkxQM2R2Q1JiU1B6M2dZOGttM2NRU291QkVJWk81SVhkcFMwRUxmaUhWQnNKSC1LNmoya3ZGLXhhRFA1MGVhQXBtZ3UxSE84bmtxTXNVSlN4MEkwSVZScHJJazEwT3U5WndRaE1KWDluSFNmU2lhSkZiZm9kQjNZTGJLVU9IQ0JSNDEyNFo0bHpULVpqbjRvWkVBTUU?oc=5",
-      "title": "Egypt explores defence ties expansion with India, BrahMos missile capabilities",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -199,16 +199,24 @@
   ],
   "unpublished": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xM1ZVQkhQeTJnbTVGSThKZFFEa2dqWkRGQmkybXNONGNtOU9wV1lRSHFaSDlwbGFDZl83TG1Xcld2d0ZpTzlwQk5qTDFERnkzNHN4OVoyb0RyQQ?oc=5",
-      "title": "JW중외제약, 비만 신약 ‘보팡글루타이드’ 국내 3상 임상시험계획 승인",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONGxQOG44ZGpQV0tXNzRQMmVXWThYcTZXSWk0MGx3S1dVdTBaZmZrVV9QZHIwN3VLY1RWZVJ2V1Q1OG9pQ3J6aVdpVXIxSEtOWWdfXzh2Y1lKNHczQ0lMRjFQMUJiY3htbFZHNmdyS3VxSFR6QzdkbjdWUVNjdVNweFc3NFY2MEFBbmJjOTJSRUVBREkyRXFfVEFsRGVrQ2dBd18ta1NCaUh4SjFoamJIRldfS0RTRDdMYjVkaUhWVXZSWXI2eXhWcjExdm1OaXlldmc?oc=5",
+      "title": "New Year ceasefire between Russia and Ukraine takes effect - after two sides exchange prisoners of war",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlLUZSVWt0R3QwOVg1OENhbGZKXzBFbVk4Wi1kVGdvay1zRDN4Z2ZralpEZzVCV1N5Z2JUcUpYWFU1d3hLUThZVUxuN1JoTl9rLXJGMlhmT3o0NmdqR2c?oc=5",
-      "title": "Israel-Hamas War (Gaza Conflict) | Explanation, Summary, Ceasefire, Casualties, & Map",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUjA4UWs5d19TdXUtNEdReXduNXNvdnBpaDUxVVhJenJGb3F3YnFPUGtXUUNaTFRFaTB3M2pONWNLYWZuOUxYNWV4UXI5cXJDLVRpTmNIQ0QwT0d5ZGd6VVlIRDctN0YtdnhfQXdsbTNFN1hLcGQ3eWtlWVE5QnZxa016V1UwcU1ZeVg2Slpmd3pPLWJfRzJKSGxIT0dtem9OVHlHUXZUa1FFRFBWclA2UkNocmlGUV93cDViNk1wYTd4Ul9WdWlfS2luQi1saVJIQVk5RWlFcUNkRWgwQ2h3?oc=5",
+      "title": "The \"silent pandemic\" that threatens humanity: Antibiotic-resistant bacteria are putting modern medicine at risk",
+      "important": true,
+      "state": "not_in_current_queue",
+      "reason": "source_blocked",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xM1ZVQkhQeTJnbTVGSThKZFFEa2dqWkRGQmkybXNONGNtOU9wV1lRSHFaSDlwbGFDZl83TG1Xcld2d0ZpTzlwQk5qTDFERnkzNHN4OVoyb0RyQQ?oc=5",
+      "title": "JW중외제약, 비만 신약 ‘보팡글루타이드’ 국내 3상 임상시험계획 승인",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -220,14 +228,6 @@
       "important": true,
       "state": "not_in_current_queue",
       "reason": "repeated_extraction_failure",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQOTM3czJSejhaS2U2QWpNalNzMHlZQVEtWGtqX3l6UnNCTDlxTURVeHpFN18zdHN3emVXOG9TcXp6c3cwdTRoMDlwQ0lNdVA0ZERBSXpxamQ1cDhWMjgtbUFPZzlyRnBjQ0lFRlk5cXA4VVowZjdvTl8xT1FpZnZHV2FWeGNPVHdSTmgwQTI3TS1xTWZ3b0NER2R2MlozYmFwY3djVTlFWl9vUi00VnJDb0RGQVRBSjdIQm5PN3pCMFg2emM1ajNBZUV6djc0ZEwtUEw3UkNTT25FUjRjZmFYNXhVMFI3YnRIWHhRcFpQc3hSY2NyWFFvUnVlV2JQTnc?oc=5",
-      "title": "Russia Unleashes Massive Missile and Drone Barrage on Ukraine Ahead of New Year Ceasefire; Eight Regions Hit by Power Outages",
-      "important": true,
-      "state": "not_in_current_queue",
-      "reason": "source_blocked",
       "rss_fallback_candidate": false
     },
     {
@@ -247,6 +247,14 @@
       "rss_fallback_candidate": false
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVkM2amIzemVXLWc1OFM3Z0xfbXRXTVR5NHlxdTBnMlVEWndJSWdSRjRGcVRscFBmMVhKVEduUDdibURzRlJBMW1EM1pEWU5pcUZjUVdGUU1JdGsxa294SDdlMDM0RVlJdFdhRzFoZXdiNzVGSXBLWk9YQktUQnZEWDlzTGVXWldCcUHSAY8BQVVfeXFMTnNDTmE5UF9RVUtBNFRHUnAzU2w1azFuRDVNVXJQdEtpWHA2ZWxXVGdXV0l0N1ZFZ1dLNHFsYzdHVEcyWHJZN3dMMUV4T0N4SlYyZXozd2lVZGFuNHc4UnZsQjhaQzZLVGs0Qk9NYW10YjFndWgxdV9ZMkRUQ0xtVGh5cTZqNkt6dEkxUTI0dzQ?oc=5",
+      "title": "China’s Taiwan invasion threat: Is the US ready for war?",
+      "important": true,
+      "state": "not_in_current_queue",
+      "reason": "source_blocked",
+      "rss_fallback_candidate": false
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlRYX2xSZExISmNxY2ZqUUVLdGZKZnJNRFUyMFpwOGVkRFIteGsyX1g0MUhvYkVDb0VPRkJaZFlMU01Eb2lpQ2dmNVBHUVEwV041WkJuNzg5Wm14amJWajJjQkVHWmJtSUh5ZWh0S0hwVUdVM3FRYmQ3OTF4TnNERW1HdDRLblJSbjVlRDZn?oc=5",
       "title": "임상시험 준비부터 해외 진출까지… ‘신약 개발’ 길목마다 지원한다",
       "important": true,
@@ -255,24 +263,8 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjRmSlA2THBqT1pIaHd4bkJJUWdmTTNyU09XX3FCLTBsa3hFZnRKVVIzeUtLUVVfSDU1R0c1Q1BUc0lpSWgwX0Q0M2tpYWpPWmVGTmV6b0xUWl9WUG1Jd0E3M0E3bjNCcU5HXzZ2YzQzaGVaX0RVd1NCVDZtYzd1VUE2aTR5ZWprR1FzZU9ReUpkZW9ZNEZKVnNqQmNsck16M1Q4?oc=5",
-      "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefire",
-      "important": true,
-      "state": "not_in_current_queue",
-      "reason": "source_blocked",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObjFDSFIzbmV2NzREX2F5QlU0NUYxbDRJa3dzbTVoRHczR1NWSy0weXhPLUxELVFXcFFVS3QwLXdQZG44T1R0dXF0V1d1ejdTWHliblBQYmZqeUxJblBhbWZKeGtQZjItSEZlWFRTYTNfZmJlNUJwZVBOT1g5LWtZSnc4dGtyOXB3dnNjRkYxTW5zd2JMUm1EVmEyMEUwTTIzN2N3Vno2dVg?oc=5",
-      "title": "Dak Lak increases vaccine coverage, preventing the risk of measles outbreaks",
-      "important": true,
-      "state": "not_in_current_queue",
-      "reason": "repeated_extraction_failure",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaG12RlNYWWtwck5WZEpmal9xTTMzdVh0eDRGVF83ekU5Sy0xcGtrZVJPRVVZYzZZSG5OaVFDUWZ6ck00b2hJNFQyTy12MERJZzBrZ0VpaUwxUGtiR01hdWZmd3U3WlhFTXVhMEpBQjBZZU9JWnJDNUhOZE5iNU9tSVVjcE11RFluc0Z1ZEs5VU80UFBIb2w5dVl0UmtSZUo5NTZDYmFZTkdBQQ?oc=5",
-      "title": "Russia-Ukraine New Year Ceasefire Takes Effect: What We Know",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeEZacUEwaVdyeTlNdzFJRkFEaGpxcEpvRm1CWFI5OTYyVGFiLWxTS21OMUFxS3RUMmtUQjBBMGNHVy1kTDFUc3FkeTNuZkNFTmt6N2I3b3VzSjdpdUhZa0ZUWlZpM2g1M0E3cGg5Z1NEcmU1RURzSVctX3RGZGpyZm5NZTc3UkRyOVJPOHpPOXJtNWFw0gGaAUFVX3lxTE9BSUZubHl0QjctM3l1UzVwanFoMXZSSVltOWlOVHV6NEdSbXlJZFZUcXpaNEY5bXVuRTJoNWZJcTVwbGY1SUxDWlI2R29fQ2daeUN3a3ZzTUUxR1ZGT2o3cDRSZGtUODNBUTVpV1Z1VTlZazBvcTRJcWhBWlJBVFhmcEZ4Sll3REU2M1h3NDNVU0pzLThNNml1Nmc?oc=5",
+      "title": "Inside the race to stop the world's 'hidden pandemic' as killer superbugs on the rise",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -287,16 +279,32 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVndzaWkzSHNRQTh1YUtKaWtfQ2daR0JZczlHbkZmeGdwX3drX3JNcS15T1JraV9GbEFoOE54NmswNGpScDZBekpoZW9EdmNWWWVSZWVrbFRwMGFQVk40UTRiM1pELWtFdEFsTTVJMWkxN2l5Z3pmQ2RBUVhRd3hVUTMzRmNMMVNSaHRXWVk5STFTRVJ0WG9pMFFnSndJbjFiWDRZZ3pyZU1jY3M?oc=5",
-      "title": "Gaza war death toll hits 75,000 despite year-old ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFl1MDY3Z2k1R2d6NERrS3dVRXk4ODRxZ1o1WGFNZV90TjJQdHpHaV9BWFc1T3BqZmNJNnlrZmVaS1R1Qnh3SmJ4N2xSS0w0d3BEb2otNGRueW9ZZmFQcERSdEkzZld4UWVpMlRMcTk5LVh5Mzc3WTc4RVF4NDBaYkpobkxjcTNmODVIOFZ5bjlpLUlJbzFfcnJUalJBVTBoWFZUOURVUHdPSEJQ?oc=5",
+      "title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFl1MDY3Z2k1R2d6NERrS3dVRXk4ODRxZ1o1WGFNZV90TjJQdHpHaV9BWFc1T3BqZmNJNnlrZmVaS1R1Qnh3SmJ4N2xSS0w0d3BEb2otNGRueW9ZZmFQcERSdEkzZld4UWVpMlRMcTk5LVh5Mzc3WTc4RVF4NDBaYkpobkxjcTNmODVIOFZ5bjlpLUlJbzFfcnJUalJBVTBoWFZUOURVUHdPSEJQ?oc=5",
-      "title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdi1jc2I3N3M3cktJVW9tM214ZW5XYjBObjNzdlA4UlR5UFBaUVFFRGdyb1pmc3RmbXZiT2xyYnZDejR0MVhqWGYzb3BnWUdKWFIxSlg3ZEFDTktHclBUNkdDd1IweEZlUmZvM1dkSUxFVE1DenJpb1NwRTF3bHA3VnlicWxQVWF1ODlGaGotSkswRUJCSW9semFPbXk3RDNhNEIxNGx1ZmswWFkxS2U4?oc=5",
+      "title": "New Year’s ceasefire between Russia and Ukraine comes into effect",
+      "important": true,
+      "state": "not_in_current_queue",
+      "reason": "source_blocked",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQVlqZHpTaUVfYUxuTmgtNXNmclB6NVdvNDJTNmZjWVIzOUdOM2tSNl83QWM0eEl6eGxMRjdOczlRYUVsalFTejBmRHJOSHZlVlY5Ul9FZlRib1AtV3V4Q1NYNVJYMldpOFJsN0lIRTZ5cWNHbmxVODJwUmRzRUFNTjJMRVNfZlhWTkFPTlVqTVVoWTBmQUNsemN3S3dOc3p1WkxwNVJhUTFBZzZDLVc0aw?oc=5",
+      "title": "Java Earthquake: Strong Offshore Quake Damages Buildings, No Tsunami Threat",
+      "important": true,
+      "state": "not_in_current_queue",
+      "reason": "source_blocked",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMzBIQmd1LW9hYm9vTjl5T3Z6TGE0dTBfSktmTTN3ZmxRZnQtUHhubHVoVkVTclRldlJvYXRrbEk4MXdDWGE5c3RDdFBNNV9EYUhUc3ozN1BIeUl0QjRsS3RuYUlfLWxMaExEU2YyalhxbTJZZkYwMGM1OFZVemh1X05TcUJPNk9NaEhOcmNmdno5YmpwNWVLeERvQmZyeDJRQ2RLcUM0QThUQnBTWlF0a0F30gG3AUFVX3lxTE8zOG5ZTWNhZ2xqY1psZTNiRTFPUTZFbVpfM05weUpqc2dEUlV2cThtVm82RXFOQ1d6SmI0OHQ2N3FFTy14YVZibXlWUVFOWkZvaEtTMHBBYUtjZkwzZ0NfMzIyVzd3OWwtVTFPOEw3RGJpMUFLb0stNWJwOVZkSXlMLUhSZU1UdEVOS1ZuLXdUUEJRVEF1VUxkc1JXbVdUX2xnZ3FWQ3B0RFBKR2JfNVpsWTIxYzIycw?oc=5",
+      "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -327,16 +335,16 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
-      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNV9tNmtQRjRaZUlLbE5TWk13Mk9DeDF3d3VyUzBfd2lJUEFCTDhfZ2RuVFVTVFd5b2hOdjk4cDVtVVZ1Y000ams1UFRycER0WmktM1FZUzZackhuWEFVYzIxR3h2VkRWVFVsYUYtVFI1NmZXTUtQTVdCODhwWGZ1STBpUUQ0b2pZMDl4c1hBbXNwVC1adWRIOFNrWnFqQXU2eVZwS2I4N1dhbVhZeWNWZm95eWM4ZnFT?oc=5",
+      "title": "Earthquake Today: Magnitude 6.1 Quake Off Java, Indonesia, Reportedly Felt in Bali, No Tsunami Threat",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNXpLamhmbEttalMwMzUxYk5MQVhPZTRUYWc4ZE1sUU5Ocjl1R3ZGbkZqbV9VUEI0Zld5c0lmY0NWa1RGWEYzM1BYeUhucDB0RHZGdmVta1o0aFZ6REtMRklPU3RXTVdWRHF5R2RYbWVJWjZRT0U4Vlg2eEhkLUpBSUhYVkFVRVpEZlhlLV9idDlNekVsdWNFV0lwU3NQbFU5eTEwT2tQZzZmRGZnei1DUXExbzVGaER6N3dmSw?oc=5",
-      "title": "Zelensky warns Russia planning massive attack before New Year ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
+      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
       "important": true,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -359,14 +367,6 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQzJxQ1Y5WmtIMENFQ1NZMjdiTXI0ZGIzdWhfSkJxT0NmbjBDWkxQM2R2Q1JiU1B6M2dZOGttM2NRU291QkVJWk81SVhkcFMwRUxmaUhWQnNKSC1LNmoya3ZGLXhhRFA1MGVhQXBtZ3UxSE84bmtxTXNVSlN4MEkwSVZScHJJazEwT3U5WndRaE1KWDluSFNmU2lhSkZiZm9kQjNZTGJLVU9IQ0JSNDEyNFo0bHpULVpqbjRvWkVBTUU?oc=5",
-      "title": "Egypt explores defence ties expansion with India, BrahMos missile capabilities",
-      "important": true,
-      "state": "not_in_current_queue",
-      "reason": "source_blocked",
-      "rss_fallback_candidate": false
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc0VYZENWNjNZRWUtalZIQXFyRHh1VGItZ0lhaDUyY2gxenE2QTJtOEV0UTYzOWVFc0swUGJOZmV2MEVSSDhlQldyVzdEdDRPWVlDRG9iY2dHaEp0OW54bWhmcVhaQm5WYS1SS21xWTlYQXczSTg3Y3BwSlpDZXBMay14dW1JRS1DdzN1S3RvVXo0UldmanE5TWgtZ1EydnZhc29RVVFFb21CSV9NSWdjLTNETkh4U0lIMVBWZ2c4SUl2T2Z2NWhfbmNtTQ?oc=5",
       "title": "Maybank Singapore cyberattack caused by authentication flaws, central bank says",
       "important": true,
@@ -376,15 +376,15 @@
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "title": "Russia-Ukraine war: New year ceasefire between appears to hold",
       "important": true,
       "state": "pending",
       "reason": "in_retry_queue",
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HUEl6eXBSTW1nSm93UXJNRlA2OTE5elRHaUtlRGNFaWlwbE9qNmNrZlJZSHpRTDBqbDFWaU1QRmw0aDhnX0lXTkMwb1hIaWJRMXRpWHVyTWhJYUptRGZuR0pKMXlJQUx4el93eUJTYTFrM1JQU0R6OUpnVVJ0UQ?oc=5",
-      "title": "Japan Funds Hypersonic Missile That Launches From Beneath the Sea",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQdEMxU1dNTnRWeTZmSy1hVU9HU2xsbXptdldKY2hXOEZjXzNqVkRVMjJnbV9TVjZJaEN5V0R0Wk5lQmZVZUVxSkcxQkhnWS14ZXJIWTIyWlJVWjBrZlVMUy1JVVdHNC1ZTnJYMFZIaXBjeGtqT2tCVA?oc=5",
+      "title": "Korean biotech AbClon reports 86.08% response rate for Nespesel in Phase 2",
       "important": true,
       "state": "pending",
       "reason": "in_retry_queue",
@@ -399,8 +399,8 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcHYtUWhiUmVhbVoyb3VFVDg2SXJPZkM1cTE3REt6MmVERzAyclJncmd5X0FYSW1TSWNrbXdLeDIxcG9za25MT0tGVXVTTUlKRnU4cmlCS0ZvcHpHcTRHMFBoWmNybGZSUm9QRDBtNkR5eV85Z1YzeFFpejFYcGtkOGRiZ21hVGh4RkduQg?oc=5",
-      "title": "FDA Proposes First Major Overhaul Of Clinical Trial Rules In Nearly 40 Years",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkFjcnd4dElmTDNjUHd5X3F3RE1WTUs5TThjZl9HSl92UF9xanFTTUpWTlUxUFpIZ3o4OWUwSDdzYlpKZzNub2hVMFVuRDNacEM4bDJabTFiTFllakNaZ0pmQmxBVlIwLU1zeXB2ZThZQ1ZTWklxS1RtN3o0dTdTdk56RUFuSzdHcXFLUGtHSQ?oc=5",
+      "title": "Korean biotech Prestige Biopharma seeks FDA approval for Avastin biosimilar",
       "important": true,
       "state": "pending",
       "reason": "in_retry_queue",
@@ -409,6 +409,14 @@
     {
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZkNXeXNNZGZBZ3o3VS1CUFFJTVVoMDctQnBIbmxVYngzcTBBUk9odV9oaUFMY3JyVTVyWXdtRHg3WVh2anZlNklNMURmdUFkVkw2X0hMNnVZVF9vZUk0cTdyY1ZMV3BpWllaTEF2b0xNRWFrRlhLX29ySXotUTFUczdJUGc1b2Rablg3Z0xZVXdSQzRIelYw?oc=5",
       "title": "Magnitude 5.7 earthquake damages buildings in eastern Turkey",
+      "important": true,
+      "state": "pending",
+      "reason": "in_retry_queue",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObHlMRXBHM25GR0F4WlVZT0NjbDlXMXlKZVVDUW5fS29VRzFiOFdpdjR0WWhEdXJVYXQ1c3R3TERZUG9ibGtzeEpHVkQwRl9HOU1qSXFVWXJpcFIxcHBmb0lsSDI1cXRWb1JudHM5b2NKajZMejljbjZwbTRYTXpmNXY0QUNRaFVQUnZSLXBUZEp0bGxqbndYaVc2czBLZw?oc=5",
+      "title": "CPP maintains New Year ceasefire despite alleged AFP offensives",
       "important": true,
       "state": "pending",
       "reason": "in_retry_queue",
@@ -431,6 +439,22 @@
       "rss_fallback_candidate": false
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYU9DTW5FVWh3NXU3Q3Yzc0ZoeEFjZ21EbUtmQWZISy1GSXljWXdzS1JUWmI4Y2dBNFBQbHlQcFg3SkZTYV9NTGVXV0xCUnpCeVg1Y0RubVFLNjFfckQwMkNrU2MzTk1JRUl3UWpBR3dSUGtvQkFBM3ptaDZDQjdMOHFEYkd6NDlXRGJ3T21NWjRjS0tnWU1sRGFEa01XeGxaeV9vRVN6TlA5Zkl4TFHSAbsBQVVfeXFMTTVDMlRveWVzUkx1Zkt1NmVkVS1JSE9BSkZpNWVBc201Nk9hQ2Y0VkphYWtjRlVxOWdyTDFjN0RCRTBxS2xacXd2cVFQN0xpYjIxVVpyM256TXFqcDZZM3VlVjdUcDZfVnp5MFVfSk1qeU1jRXFDZ1ZWamhneHcwLS1NRmlfaFJ4SUhoQmZaTE5Sa0NQaW9DUFdvZEw1U2NEQmRRaEE2RUdmSk9IZkdMTnhxM1ZNb1A4MzFtMA?oc=5",
+      "title": "Magnitude 6.0 earthquake strikes off Indonesia's Java island",
+      "important": true,
+      "state": "pending",
+      "reason": "in_retry_queue",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOakNiT29GalUzOUU5MjRKSlFmUm9yN3VKeHZlTDBoWkN0XzN0VDI0MUR1b0c1d1VqNU0waWd3Y0lsU0pVX0QwSWE0c3haNDRNVlM5azVwa1llQ2pna0JmSV9sX3dGbmNOeGxuS19WWUxrTXhUTWpTX04za1NmSVdXaVV6OHAxQ01ZQnFXSkVGZEtIeF9mM3ZNSzY3aTZ6QkdCa1FsRFJpdURwVWVkakU0?oc=5",
+      "title": "Russia and Ukraine enter New Year ceasefire and aim to swap more prisoners | ITV News",
+      "important": true,
+      "state": "pending",
+      "reason": "in_retry_queue",
+      "rss_fallback_candidate": false
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTTVSaGZhR2VHVjU4QnBERVphMVlCV2JBa21xajI1eXlNcjVwb1FfMEQxUWkzaC1mSE95MFBOM3RZdXV6YlNXNVo2TVFGY0NpT29WZkU5TGZTZUlsR3liMWNnQW1Ca0tfVkRENW9Pb3BkRVVJdGdkWVlrZ0JiX3pWMlRLTUpfUFAtUmV4NHA5ZlJ4YU40NXJ6RDl3VXFPdWFzYmFGTDNpSHBYUFNXdE5tbFAyZDUtVk5YSVpyWGRZSTJ3RjhUVkZLX05pN1BkT2g4amc?oc=5",
       "title": "South Korea reaffirms non-involvement principle in war after Iran raps Cheonghae unit bill",
       "important": false,
@@ -439,8 +463,8 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTVad1I3bEhEenNwcjRPZFVXSHpZOEhtRzlHd2VEUFlxY2xacnhxWmd1Smw0Z2MzLWN0dVF6U3VTVjNLMEJOUnZBeGlYZEU2SUZUSjZxYnBGdUtqVHNIMFowbU1zSHRzRV9GS3kyaHhwV3h5Sm5LTEE0c3RjcGlBbFZXS2hjNkRJdTRpQ2U4U2JmcWZaNTFDcTJCOWRqOF9uR3FqSS1CZ3dndXlvanpscFJWM200QlBXaHhsNDhoZWt6anhFLVExT2l2dG9PVkh1bUdqZl8taGs4YnhTUy00?oc=5",
-      "title": "Moderna avoids $1.3 billion payout in COVID vaccine patent case",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQWVhMDVTMXB2NUF4eGNSSUE2aEdrcTdUOHhoRGVyVE5Sa1RNQlo4MkJuNWpVMVlYZjdSeE1ieC1XaUNiUHFVeUlQbWpPQ1hfSHpHUTEwNzY3Sy1ib1VkbW41OTRQMnJ3M2tvYmhGZnlJMDVGTFFKZndZdlM1ZjAwejJuekZFTlFIc3YyazNDckdaZmpqaGU3ck56WWwyVEtHNDQ0YkdTdk5LdVpvSG5udDlwdVhaSUt0OUZVOFgwRkZjRk91WS16WTlRRkZXRkJKS2hfTzNR0gHbAUFVX3lxTE9OTnEyOHFRck0wLU5yMG9ZY1hobjJaVFN5NlNkc095Tmd1ZzBBNTFWWlJfM2lyUWV4T3pHeWJsV1ExVDQwaTJ2bXNxVWJxcFp5eXc0WU9neXkyOVY5dFE1QlVVZHpncUxVT0g1TzRsSGY4SUF0VkowT19xQzVRUEZTTE9FVFFoRXg0R2tkblhtNUF1YUlTNndSQkVQdDg2RmRGdXl2Vnk2aHI1U0NtR2I2dWU0RWtOZjdjOGU4dU5uaWxKMXl1REdaX25yTzFnbjBRV1lEWTZyeVZUdw?oc=5",
+      "title": "India implements third tranche of tariff concessions under EFTA trade deal",
       "important": false,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -463,14 +487,6 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CbVhWMnV4dGozOElGa2ZETGt2TzcxSWhJUlRtUTlxSVR2cWtSa19heXBjSVpnRVBGaEpMY2RzLWVteGhYQjFSMXZXcG1KTHA5aGdJSk5JVmVVdjZranByTVg1OA?oc=5",
-      "title": "음식·약물이 장 건강에 미치는 영향 추적…KAIST, DNA 기록 기술 개발",
-      "important": false,
-      "state": "not_in_current_queue",
-      "reason": "source_blocked",
-      "rss_fallback_candidate": false
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VRTZrRjJQYnczY29PSkJwcHR6RzgtdHFQNE5PT2V3Y2cwSnRMeUF2QmJ3UGc3VG95UDd3MDltLWN6bVpqTDZkcFVEaENhZW12b3JKMHJYVlVYM2dZWGx6V9IBeEFVX3lxTE1TdjhoYm90ZGdZWk84azVDZk1aa3d1OURoc2cwd1o5ZU9OQXFEalR3TVBTNXAyektGU2pCbUpNb1hLMEpuSkluMk1Ecms2LWxQTTljcW5OTzFNX0lCMUZyUFBPN2p4UlBQekFaN1piTXdJSW52ellYZA?oc=5",
       "title": "반도체·디스플레이 만들던 기술…수술실로 갔다[의료기기 결산⑤]",
       "important": false,
@@ -487,22 +503,6 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XZjNUSmEyVjh1aGtpSkhxMWY4MTFiODhjclI4c1ZXcE1lNTJPQVJtSG5Eb2k5YVNLM0dBZTY0ZE5pRUFtMXdlU3poYjNRQjNhVFBoLUtYY3dXbXVYVE52SnR2YkdHa3B1?oc=5",
-      "title": "방역의 기본은 백신주권이라는 구호가 아니라 신속한 진단이다",
-      "important": false,
-      "state": "not_in_current_queue",
-      "reason": "repeated_extraction_failure",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ucUdTY19ZZUx5VDNsVGVlc1M3aWxlYTBhekJ6eU9SbkItTTY4WjZTVHduUTNGaXNzYURNakhCTGxZblZRVnhibm1yTnlYSHVVazh2Zm5QX21Ha1FMNUFZVUhKXzRlbHB1eVVyZG9XX2xVM0piZVE?oc=5",
-      "title": "China's Controlled Nuclear Fusion Theme Heats Up: Lanshi Heavy Equipment Hits Second Straight Limit-Up as Financing and Experiments Accelerate",
-      "important": false,
-      "state": "not_in_current_queue",
-      "reason": "unexplained_not_queued",
-      "rss_fallback_candidate": false
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOamdfNlAwZXFhXzEyRHdHMm5iakg4TEMxWTB3M2JEbHFXN0xLczV6bnQ4dzhTeEpHX21hR3NOeVhoSU82RzNyODhOYlR6ZURlN0lRXy0xVldyZW41Q3JsOVI3eHF5UnZKS0h2c3R6SW9sdDRjakxYNDdzV3NSS251dDczVVI?oc=5",
       "title": "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran",
       "important": false,
@@ -511,8 +511,8 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTVhiWWJjNVY1Y0xxWWZEMFFqcnpBanVUZmNhNkhmYzRITFRpREdHZlZTUjFVUXc1UVpZWHRiaGNEaTlpbFVIelZWb0I4RWVMTWMya0h1Z0RoTTdueUZhb3E2djlzQVFOVVdjNUpiNERvNWhQV0ZnQTZwUVgwcFlBaVNmSUpjUzQ?oc=5",
-      "title": "Vietnam lays groundwork for nuclear power revival",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRlJzOTF2ZThSem9JTmk3QmtuZWh2UjZGNEttS2FMZjRPSE53bXIyWDVhdWlXV3pXR3hxQ3FSWC02QktDTTBlblgyaTFzblJnMlJaZ0JoRHhDVk1CRm1jRzEwZjU1SlA2aXZQVzVfald5SUJnMnJ5REllOU1XZ3BrU2c5Zkplb2R2MEdpcA?oc=5",
+      "title": "Will US and International Sanctions on Iran be Lifted? - Energy News, Top Headlines, Commentaries, Features & Events",
       "important": false,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -527,16 +527,24 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdVByNUgtSU5zdENsZk5pZ2ItdVVxb0VrekpBanREajlMMlB0R1ZxZkVoM09MQXI3bEl2S2NFQTNSdnN5alFGOVJ0TllyTHV2Uy1UT3hGcFd4LVFXOGFWUlhqNjRha2JlTWVNaHBBUFhDVWpwQ1VMY3VBQngzLUNSMHJMWTYwSTNnSmVFUVJFVUlXNDktS012dG9lOVZ2Zy1qYWtDRTJTc9IBU0FVX3lxTE83Zy1NcnlZUWd3cWJkUk9GNFg2SV9OQmRzU0hTd1BhempWSS1Pcldtc2NqV3RXU19RSUNkV0tGd2NHTVV0WFVFcjlMaXJCblVzcE5V?oc=5",
-      "title": "Saudi Arabia approves signing of Pakistan-GCC free trade agreement",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ25jVXZTT2xZQUNwMHlqZ1g1SXlaNlV6Y25rdzlXdndlUUxYX2FQRUc1QlN4Mm1rd1FBSzE3MElEdnFrRGxzanpkYkZFUmNIODBrc1VKTmZaN1dqTUVKY0VzUWlNd0I2MlcwcDltUGJLVlVTcWMwdUpCXzR5VFBnZ3BOVmx1eFJkbFR5RTNnVmdOOW9BTjlfaEpxMEp4enNGd3U2aF9vQQ?oc=5",
+      "title": "Israel unveils major Iron Dome upgrade amid fears of renewed war",
       "important": false,
       "state": "not_in_current_queue",
-      "reason": "repeated_extraction_failure",
+      "reason": "source_blocked",
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2tmcmk4Q0hnV01KdE5ONDZ1dFp1cjlBM1ZvNl9SLTRjaTdNdFhWWkdQazBvM2d0S2ZObHVmQXpLQ1dtMmotLUI4X2tZWVhrZkQyZExHTExsMGUyWFVXTGg3RTA3OUpTM3owV3pmRDFaa0kyOEg2aS1lTS12VXA1Q3hHVkNLcXN1bE1saTdjVTB5T1g0Z2JwYzlhcmlmU003SmJPMnpfS1NuMFRy?oc=5",
-      "title": "Pakistan-GCC Free Trade Agreement Draft Approved",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaF9Nby00WGhuUkgtZXAwUjI2NHZDN014XzJxd0JqS0VLZ2NyaTB2OEhFMEVwUEVvVG5Pbm8wOHBJZUdWWF9TemxiMkV2VE01aEgwTkdxanh1THNpTjZsOUl0SndJZ1lwTHlreXJVN0VWWmNWT08yWE5CZHFRZWxMTWFEQTdxRnFEMFVfSTFqZEZyeTRIUG5DMmFsbVN0RHY0endMTTZaNA?oc=5",
+      "title": "Saudi Arabia clears signing of GCC-Pakistan free trade agreement",
+      "important": false,
+      "state": "not_in_current_queue",
+      "reason": "source_blocked",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ1dYSVl3ZGh1YUpCd0lPX0JqUW5LdEwxUTVTT002cnF2QnRiN2VjLUhRenN6TXF6QUhtaXc4ZV9SaTlWRmx3MmpOTEQ0bERpZnY1eW5TbnkxSFFRZ2JQcnBjQjVqVjN0RWpmSDZSRFJvS3IxanhuVjhCNEhYVW83WEZCc1RoUmhSb09EaFhlMHJXTDF5bmMwRGttT2JoZXlQSTNZS1V3X2RTcmF1bHc?oc=5",
+      "title": "US President Trump signs East Med Act, highlighting Greece, Cyprus role",
       "important": false,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -551,6 +559,14 @@
       "rss_fallback_candidate": false
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdGtRWEM5TlZYb1RQUWdOcW5xNk9sTUpXU000eEhWYlYtM3RRcEhjTy03M0FwS0U3ZUpkdGFhYXZETVYycnB6ZlNiUDNNTXVBNG1xSzhwWFExRlMxMjFRTTFYa3pnUFdJcDExdlhyLVJET0p0UjgyZ3A1NmR5VEJoNTVMdmxmWkNoR0hQZXl1RUItMUc0bUJ3a21feHVnbkNvMFZJUC1hRmFwbWRHSkhwQmZVODQ?oc=5",
+      "title": "US case for Cuba strike echoes the Iraq war, ambassador tells Euronews",
+      "important": false,
+      "state": "not_in_current_queue",
+      "reason": "unexplained_not_queued",
+      "rss_fallback_candidate": false
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSkVNbUxjVGNLc3FGUjRLejhXSVNva0lDaFo2Yk5HTnN5aXpWSGpMVk9TZEt0bUI1RS0wTUhScEJqS0FINy13QlNnVngzU1VWVE5ZWkNCWlpLYUtWa2wtYW9rdURCWXNIeFdaS2ZFSzdQSjNReWZPTE1nTGtnM2Jad2dmZVkzV3E3b1lramhXaUhXWEpzOHlyTEpWOV9HUnhUS0IwTUs4VDBXR1RyVFBSaTViVE13QdIBuwFBVV95cUxNTjlROFprbERQYTdVOURZYnpfZU9LQTc3ZEhuTlY5M0ZFUV9KclY5dEltZHNtNEtOby1wTDUxS0tCQzJhRGZIVWlXOWRDQVhqMFZXV0g5RnhIVDAzYUhNeC14U0Z0aDBrYUN4REVxMkhfN0Fya3JvZjc5eHY3VG4tM0EweFVsRWMtOUFxeGU5eHE4WHlHdFRDeWx5Ml9ma2Zha1dyNUJkZXJGZVNTbWVQa1dDMm02M1ZjS05v?oc=5",
       "title": "Challenges abound for Malaysia's semiconductor sector in 2027 [WATCH]",
       "important": false,
@@ -559,8 +575,8 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTTZ4Nm00aFBXVzBTbGRwY0gxVkJxUlh0NTJVcExjS2twUFhEYUl4N3pzcFNqN2tMd3VOR25GeERicmg2RHNvUVUzVTlkRllUdjBGN0pQVjBqNEJjRy1iQXQ3d3hGOVlQYU80OVdjY29PRnVVLVZOcWFJdU1qbGVSSGYxeXpiM2hHN2c0SEJPRmpPeFlxM0VuVllkQ1dGSkNLdGZLRVplOEZzV3prRHRxNFVwNFlzZnIxcmpr?oc=5",
-      "title": "China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZjFTT3dRdTRhbW0wWUF2aHlVWlVEUlliM08tZUgwcjlKd1B1UEw4Y1lhQ2VoLWdmMmtoc3RoQVhwbko3ZmkyaTFJYTBaRUxLOUhUcDQzYXdxY3BFOFotWTF2VFI1WWtpTThoY1VmbGZKTWc4TG1JWU5HODN5Qk5YcE1KQ3U1b3JjRWRVbzFZbTB0ZVdBb0pDYjFrcmF1WWVlTDYzbGYyLVhId3FjNDRkVEhIa2lGWkZRWWdCQ1lZdE4?oc=5",
+      "title": "Brazil Economy 2027: Inflation, Interest Rates and Fiscal Policy Shape Growth Prospects",
       "important": false,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -575,16 +591,16 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa28zRGhoYUxGUGZ0SlhTQTJLMmJQZWRyVnpCWUxpNkJvZ2FfaE9Db0tBWjFudC0wWGU4QnloNDBrRHc0VUFXekxoSTVxazJ0UGlfWmZETGhvbjBmSEJSS3duZUU0d2RnQmk5VGdPcVI5WlYtSzdmVUtoczdWQjcxcWwzTHh1WVBNVFd3ck1JOGxRX2VDbTVBLUpPYzFnSWVtNzVNam85ZFdKMVFWeXRrV05GTjQyck1LX1NKdktzX2pXZTV6NXJv0gHHAUFVX3lxTE5rbzNEaGhhTEZQZnRKWFNBMksyYlBlZHJWekJZTGk2Qm9nYV9oT0NvS0FaMW50LTBYZThCeWg0MGtEdzRVQVd6TGhJNXFrMnRQaV9aZkRMaG9uMGZIQlJLd25lRTR3ZGdCaTlUZ09xUjlaVi1LN2ZVS2hzN1ZCNzFxbDNMeHVZUE1UV3dyTUk4bFFfZUNtNUEtSk9jMWdJZW03NU1qbzlkV0oxUVZ5dGtXTkZONDJyTUtfU0p2S3NfaldlNXo1cm8?oc=5",
-      "title": "India, Italy Hold Talks On Indo-EU Free Trade Agreement",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORVdUY1dnZnlqQjdvcl83cVQycTBTZkotdjZyWjNHS2tqMkU3RTluQ0JOVnZQdjRBSUMwcW9wVm9qOWphTjJRNDZIZDFZNFZzMWRIUllQd3BaTGc4Y09BekwyN2VpbFN4ay1hcE1MR0FURFFwV3J4R1owbGNRakg4Q2g0UkFOVllmTDlaUTZ4R3MzSzRZbkFBdlNCT2ttS0J3WmRUNkJWWDh3YmVpcWI4Q2tjRnRCVHgxeHBoTkljbXN6QVRyUWfSAcsBQVVfeXFMTW0zZDl2WXF6cTFVaUdGNDZUME96V1RzbGNJbHFzWnNzbFZIYl9BdUFqamtvUE85Y0Fydy1RU3hKcFdUX2liSWZHd0tuMHBCcm9zc253RnNpdWZlTUN3N2ZSUjBuY0NkRTNBTnVpUkpXMkpIVG5hbkpmQUh6eE5SUkdzNE5RUkFrempxRVlIdHFJVFUzTFJaNFhnYW1Mc0s5NjJiZ29jbUdEMUNqeUFrZ01ZMWxJUU5IYWZqMHllRy1xX1BmcTN3U3k4Q1k?oc=5",
+      "title": "Has Trump’s war destroyed Iran’s weapons arsenal? What new intel report reveals",
       "important": false,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZVprZ2tiZUZnblJTX3Vudk9ZdVprTTNCcjlDcHBReVpUcjI0bzdFSWRtaWZXNW91ZXNBbWxoLU1vNGIweDFQRG5RR2dCRGZJNjY0TGc1TGlaYm9vS3J0alNhLVBXcUd1Z0lTTzVHMzdsVUVVLTBTamtxR1BROWY1bU9MYjFZd3RfbXNGOTFLXzFFLVdpenFYNFBDLVhBZ0UzYlR0djZhRC1tOW1RRi04WTRwUDBXT002dnA5WmJhWWw4aFVyRVdoZDlvdmV4V0HSAdQBQVVfeXFMUDFiMDVxS2h6OHA4VTluaWZzUFQxUFh6Q2V4Z2hab3dWaVFmbURMVWtxYU1uWktGS3k4OC1QVjlsRzNjTTQ2ZlBCVG5nV2JrY3MxYTFYZDZMUkloLWNiMWttUk02bC16UG1QcjIxUzFfVF9JNWJhZFUyNF9Mc3ZtYXRnQkxZYTkxbHJDVG1qb0JGRWNZMy10SnFwdTQ0VDVZMzRWdmdmZmRaeVlpY1VuUmVBeGM0dDRfSTVZOFNDTndfQzRPSjMteTNsNXdrWlVTRG9sOHU?oc=5",
-      "title": "Maldives President Muizzu's aide denied entry into India, MEA says looking into matter",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa28zRGhoYUxGUGZ0SlhTQTJLMmJQZWRyVnpCWUxpNkJvZ2FfaE9Db0tBWjFudC0wWGU4QnloNDBrRHc0VUFXekxoSTVxazJ0UGlfWmZETGhvbjBmSEJSS3duZUU0d2RnQmk5VGdPcVI5WlYtSzdmVUtoczdWQjcxcWwzTHh1WVBNVFd3ck1JOGxRX2VDbTVBLUpPYzFnSWVtNzVNam85ZFdKMVFWeXRrV05GTjQyck1LX1NKdktzX2pXZTV6NXJv0gHHAUFVX3lxTE5rbzNEaGhhTEZQZnRKWFNBMksyYlBlZHJWekJZTGk2Qm9nYV9oT0NvS0FaMW50LTBYZThCeWg0MGtEdzRVQVd6TGhJNXFrMnRQaV9aZkRMaG9uMGZIQlJLd25lRTR3ZGdCaTlUZ09xUjlaVi1LN2ZVS2hzN1ZCNzFxbDNMeHVZUE1UV3dyTUk4bFFfZUNtNUEtSk9jMWdJZW03NU1qbzlkV0oxUVZ5dGtXTkZONDJyTUtfU0p2S3NfaldlNXo1cm8?oc=5",
+      "title": "India, Italy Hold Talks On Indo-EU Free Trade Agreement",
       "important": false,
       "state": "not_in_current_queue",
       "reason": "source_blocked",
@@ -615,32 +631,16 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMVpoUTdjTjQzZmZnRFhsMHZHNHpzdnNIZnRyNEgxbi0wdnBkdlpEUC0tMVNQbHNTQWRtcVRSM3JZdmRBQkZDYkdYQUNjRWNkdl82NU1vNVlkc1pyU3d2UWhiUlhIOURTZlM3eHZRZ0ttRmV1NExwQjRoVlQ3YUxjUXVFel84TERsMmR5ckFxb0xMTlhXVGtROV9qMWNSdEZ6ekdvUXJVZGRsN3ZVelJFalFhOU9abWJ3MnBZdUh5ZFRoOVpTaXUtaW10Y2E0dEFXSVR4VXNDRmzSAegBQVVfeXFMUGkxWS1tMEZMTVdGakNfZl9LWkVfaG94aFQxLVVCYkhXTjgtdG5MekwxNE1OMHl3RkprUy1zalZkZGlMN1MxTEk4cGZ1cDVQOXlSVk1HTUUzM1dXc2YwcXpIWjlhMmNpTjJ6WVJwQ3ZiWHFmQlVZdWpQS2xxa18yRXJMQmtzQS14SVpDckNMa0VOSVYxSGNhNThZN2thZlFfa0l0dVcxWlBILXR0YzMwMlFBNlZtMHptYi1PTlpUQ0l4NWRGSTE5ZFVHeGgxb3BwZ0l6SWl0bDBRb1dLakJFQXFkUHVWMHIzVQ?oc=5",
-      "title": "India Introduces New Dairy Traceability Standard To Track Milk From Farm To Retail, Enable Faster Product Recalls",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcmpTbTRodlkwam13VV9yYzBQZ3RGSVZORklHMElDZE1WbWVaN194aGZyN2dNalB4VG55UDU4YTFzRFpLbUJXeDR1TDBhb1pOaVJ5WV9PTW5YYmdseWJ4UlFzdnExRjltMEkyNGFYbHZEaVpOMGtYeWxXUjR4czlJSTNleVNmQjV3MlRKeE9mWUs0STlNSEhOa2tXb0RLV2hSbVRybmxoM04xMVg3eHE5TzU4dzNRV2U4RFFnbWNzekxINWVwbmh3SVpleE82S3Z6WVBTblJjSFnSAd4BQVVfeXFMTnF0MzI4bmljSWVVRTFzMU0ybEstNDVMRXQ4aC14Zl9EaFZqbDZwbTBUb1E1ZGJWN1NYVEhUOElFOENNeW5MMW85R0lhOUZDSkpSS0t4SEE5OFdseVV4VjNmYzVrTF80eFVERmpVVWZNRG8tRDN6THhrR3FYV1BrVXdkRVNPbjdfS0RNSi1iR0RhWkVCQjFtTFpiMjM5WDB4QzNqMm14SHVIZDNkNnhiUEQ2cnBYQkFUcWp1VTgzajV4bEpUZnIzSUlmRk93aDZ6b3llZmdzYmdZOVV5NjF3?oc=5",
+      "title": "Ukraine’s Ambassador to Türkiye, Nariman Dzhelialov: “Not Joining Sanctions Is One Thing, Helping to Evade Them Is Another”",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLW5yZnIzQ0w2RHE4LTFYb2NIU1RnTFQ0QzJEeEw5cE9YcTBkeDB1b08zd182ZXBHN0x1RVRQcXc3NXBMNm5mM2kwV1RWRXhXUFVyZzFLcXd6RzlXc0JxaXBRQ21kcmpLRHZYazBnc1RieTE1cXBhQjUyQ3AwNG00M3dabEJqcFlJa04xUE93WkpYZnp5Z3d5SE9hbV9Kb1JKdHhCTzliNnVKV2ZzMl9GMXhzSEdlWW1XNDF3M0gtdjlFZU1qYWFJODJrYUNwMUNMTGthbkdaUDd4YW9KZXfSAeQBQVVfeXFMTWQ3UGJvWXBIbi1kczEzMEM4R3NwM2pfTGl3ZkVOUUZMOFBCX25Uc3daamVYU0ItaFJITFd6ZTZLS0JWSVlPYTlqNUpzdWl4N3RIQWtFNUw5REh2bVB5ZURMdzd3V0FIT3AyT2ZWUWpLLUs4eUVXOWJXM21GRGQxakV5eXRhWUx5V3gxaGJhZlpGcjkzRjY3ZG9SMWdock02by1yYVNqTHpJQ0JEWW5ydDBZdjVpaGpmLWI2T0hMbk9fOWJ5bkItclljR1JETEZMZGR1WU91dnZSOWZrbWdjYXVYNHVh?oc=5",
-      "title": "Floods, fires, building collapses, industrial accidents: Deadly disasters of India in 2026",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORlQ3Qm52aXhaMllTTWFtNlplU0tKaGZTVDZwbFpacmpubnZSOVVyVUdyTlh1UU00TVVDZ2laa2xrcFM2WllkcEtENXJkOTVLSHhMUHpVX3p0WW5ZTFMyUzY4WU80T0hfX1o1WDVwaU91T08wN2pLemtSQ2c5TUxHVnNvRXB6NFl4MzkyM1BYUHZnWS1lc09kLUVaaW5mMXVEeHRBaWotMzJ3aS1ia1JOQ0lyTHNURE5TMjg5YUtEMG5HUXNZN2lHSVlXaTdlLVgxZnhta21GcjlGblJDTHZoR0lma25lWVNXcHc?oc=5",
-      "title": "Taiwan Mobile Clarifies Report on AI Opportunities and SYSTEX Acquisition",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOS0xZUUIyN1YzaFRzREVybWtBOTR2VFY0ZExhRExmc2d2S0IxQXk4Y2VIUzlFTHhYd0VuNmE3RnZCZHRlVlJoaXgyTXl4NUhFNkZGX2NIOUlJcXZ5cS1qWmxIMmhfZXRmMFhhakQxdFhCTF9yeUVTSEJpVUFYYkttT0ZyMEtUUDg2Rms3b2V2VzZiYlBIMFhVWU0ySVgwVlZ4SzJXXzV1NGFDN0tQdDcyc3lvaGdYa3QxajVCdlBsRWFsVGE1QUVHTWtGYmFlWDJHNUppcjlrNktvbUhaWmtVRFlzUWsxMDY0STlyV0QtZ1lJdw?oc=5",
-      "title": "Chickenpox cases rise as Florida pushes to end vaccine requirements",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdWtuQVJQbGRpcEtLOGc3bHZZWEtDY19DRXo3SmVoUWtpeDhPU1F5d0ZWMXI5Szd3NDF1bEQxczB2RGlfclNVRndub0dxdGx4WDlrNHFDQU9sUDdYMi1aM0hmQ1NzTDBSV3IyN3I2dnBUNFpaMlZWLTlKOEVUbVY0QldBZzFSTVBqYjE3Qmx5SWk4TEFLekFTckJ1S01qMXM1S3c2dHAweEpaQVRQMXlqU19RRWF5dlJ1MkMwUk92M1pDdlNqVDJtYnVkaEs5TWtkRExhVUVOMkJVMGxqbk93NEpBVVJuUWk4UlNlUURR?oc=5",
+      "title": "Bacterial Contamination Detection Media Market Growth Driven by Semiconductor Cleanroom Monitoring, with 8% CAGR Through 2035 - News and Statistics",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
@@ -649,6 +649,14 @@
     {
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0yRVFqcFFjZUpRNFFEcVVwSWJOVE00YU43dWZVVDFtYk53OHVNcllhX3NpRWxlcHFwT2JN?oc=5",
       "title": "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities",
+      "important": false,
+      "state": "pending",
+      "reason": "in_retry_queue",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8tQUppWWo5VGZVTU5ra29odXBzTmFTcUU2TV9udG00MUlxNkFuMXBPR3oxNzJxV2g1c2pB?oc=5",
+      "title": "Pakistan Today | ADB Funds Major Water Projects As Saudi Arabia Approves Pakistan-GCC Free Trade Agreement",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
@@ -671,16 +679,16 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BNkhyUmUwYTJXZjJIeHU5UDZKblk4bUVDN1FtRVpUT0d3VnlxR1hQQnNyak5EWmFrQ0tiamV6ZUdJSEtSdFVSV0R0aWV1QlFCbHNrQ0lIOA?oc=5",
-      "title": "“The Iran War Has Changed Gulf States’ Diplomatic Calculations”: China Makes Inroads into the US-Led Middle East Security Order",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RT3JRQkZPV0ZpMHZwdi1TZlRFZlNibWVuT1J4d1VtaXMzYmo1Tnd2WUVkSUlPYm1Rb1BNd0c5dVppT3FUWlZNbHdoamRESlg0dWc?oc=5",
+      "title": "[Breaking] South Korea's Ministry of Foreign Affairs: “Identities of 2 of 9 South Koreans Missing in Nepal Flood Confirmed”",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBReHcxRE5WMV9HOHY3Wm52SWdFVkZ5bTZJUmJQWVJPYWp0T2tnbmJPSnB1RzYwLWNFQkFWdHoxQ2tTbERKY2ZhSjRKVkVLcFExVGE1U001U0JzVDV3ajlV?oc=5",
-      "title": "Kazakhstan's Kurultai adopts 27 laws in 2026, with 23 signed by president",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BNkhyUmUwYTJXZjJIeHU5UDZKblk4bUVDN1FtRVpUT0d3VnlxR1hQQnNyak5EWmFrQ0tiamV6ZUdJSEtSdFVSV0R0aWV1QlFCbHNrQ0lIOA?oc=5",
+      "title": "“The Iran War Has Changed Gulf States’ Diplomatic Calculations”: China Makes Inroads into the US-Led Middle East Security Order",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
@@ -697,14 +705,6 @@
     {
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlUzVvVmdWQ3B1M0VhbXI3SFloM1dJaFV4aVZ4VGpEWGVmR3RmblBlXzJTQnRvcUVod25mcjFvU09DTnNyWjVXZ1NfMXRKUTRYaWM4dzVGNWo2LXU4ODNxdHNB?oc=5",
       "title": "China congratulates Saicic on his election as Serbian president while experts expect ties to remain largely stable",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IMDAxY3RiYU1YXzVwbk9Xal9oS0M4NTh4YnR3LUx6SWUzSFNTTVN6VGhPelZabDVHaERFeFpiTWFqeUpXUkhYNzBvNGRfeFVPVkFHVmxlRnYyUWMzQzhqOG1JYjVKNjhyR0xz?oc=5",
-      "title": "[속보] 李대통령, 대구 도심통과철도 지하화 제외에 “사업신청조차 안해”",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
@@ -735,14 +735,6 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QbXBtaHBxalFPYXBmWjN1bS1BYUVTdUkzNG9JVUlocWxTVGd0c2xEYnk4eXBWblNtZ0xIb2VmOWk0eEFseEQwVGctQ01rdFhZbEMyRmNTS3VESExXdzdUZHU1ZFAzOE5UZjE4QzN2QjJ6SXFQ?oc=5",
-      "title": "Brazil’s Mills Took the Hit but US Importers Get the Tariff Refund",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01SnlqbF9vQk83UTJlemxxTHNnQmFUbVdFa01LbVBCckhuY29ud0dKVGVVMVZ6TXJoRnpFaWtOSkpNV3JfV3c4NkVqU2VaSHd1R0ZORnc4aGxmT19zaGYxdTJmdlRaXzV3SWNaNW10c2RwbGZUZFE?oc=5",
       "title": "Vietnam's Prime Minister Tasks Ministry of Finance With Leading 2027 Growth Strategy",
       "important": false,
@@ -767,6 +759,14 @@
       "rss_fallback_candidate": false
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YNU1kQ2FZa3dkbFEwLVNORmxvWkNjUndYcDBUTVVRbGdEUmxBZnhWRzVoVHpnUHh6bS1pcW9nZW0xdFZRQ3VpOW5KbGpvSUJlS2gzeGdhY0JlWUlja3U5dGlSOEVFY2RtVGhqN1oxdTB6QW9vR2VYeVVR?oc=5",
+      "title": "\"Taiwan Is Taiwan\": Island's President Rejects Trump's Suggestion That It Belongs to China",
+      "important": false,
+      "state": "pending",
+      "reason": "in_retry_queue",
+      "rss_fallback_candidate": false
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80UmEwTHhkUzlXTnZBcjd3U0JWSFQ4RTJicVU4dlp2QkdsaE1NWElLTEVtRmxIV3NfTmxiWUpzU0FwT3VZV3NHRjB3eFh3NnBBczlKbkk0U2lqOUN5cVU1ZzZzRDEzZWtiQVZPcG9HaEp1TjZSYjg5Q2xyS2hHSFk?oc=5",
       "title": "Ukraine Takes War Against Russia Global With Covert Missions From Sudan to Syria",
       "important": false,
@@ -783,14 +783,6 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZS3djUHJfMEpaTFV1S0ZSRWxxcGN6cFEySFdXeTcxa05uSnJBdXFCUEdQcTdQU2kzbVVjQnI2Q0wxVm5pT0pMTTgyZzJsUkxxeU1ZUHVLeDA3YXRwV1hWd0RwcHdhcXBKQVlqZzBlbmhmREVDa2dsd1JGTGZUdw?oc=5",
-      "title": "Presidential election to complete Kazakhstan's political renewal under new Constitution - MP Aimagambetov says",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LaVp1Mk5YNndLSktDYVFWYnFVdlRpSy1wV3FZcTNlLWdyT2hoOUZqSVh3eGdqZnpfbDJhcHBzZXBkNDI3TWZZdU1ZaHBmemNVV1NvV0tFYWl6RGZSZlc5SldJaWVma015WUt3Q3M2Tk5LRjZtOUEyY1hTY092Zw?oc=5",
       "title": "President focused on Kazakhstan’s modernization strategy, spokesperson says",
       "important": false,
@@ -799,8 +791,24 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcExNSHVDMm9zeXY5WkNDTzZOSDBsbjlKQ1Zpa04zYW9hQ0U4ODAxNEJwbE9OWS1aUHlBREhCWXY1OFJNWjVQUGl3bmxHUGxmRnE1TkRDOFZtSWNZSVR1aXVHNnRJRl9MVGpQM1A5NkpmZUhIYV9lNXJvakt4VzFWTW15WEZXaFFG?oc=5",
-      "title": "Saudi Arabia and Qatar: How War Changed Gulf Money",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zOUlIdGVUQWh4LVduaEFYVnZ3LXl4NFR1WkRSREZOWUdUQlI0UlNRUURlYkMxLUdhVGtmbHZfTkI1Z09pQjVndHNfeHJFVVQ3dGVZRG4xMTBjZ0FnNC1JU2tsdHM5UkJ0SlA0bXN2ZE9WMlhsTDUyMG5VMkVmUQ?oc=5",
+      "title": "President of Kazakhstan awards literary prizes to young writers and poets",
+      "important": false,
+      "state": "pending",
+      "reason": "in_retry_queue",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HRUQ3cTVXalJFRXZuSk1LQmE5RGJGYjJ3d1VnLUthTTRFb0JmVkd1VnZqc3lWTnJwY09HMEZsbHBkS0dCa24teVh1U1I3cTd6S3AxNVQwbExhQVR2Q2hjSTAybktMSC1HS2xpaGxGX2ZGcy1ocDdsZ0dOVzJBZw?oc=5",
+      "title": "New law to foster culture of inclusion in Kazakhstan — Vice President Karin",
+      "important": false,
+      "state": "pending",
+      "reason": "in_retry_queue",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQMjF5a0lobzV6WjVsRjdlSDdLcFFubERhV3Y2QmpQcmpvZUx1Yk9wSENxWW9LSmw4dG9LZm10ZE1Vd0RyYjdieHJFOU1Ya3pwU3dURG5UWjhUdUZmci1yT1NSLVlwWHlscUtVZHdQc3lGUEVEbUU1dWVNWS1na010Zmw2bFhqVkFyOFluVGtmbGxQdnFOelliNGtyZUs2MlE2YTZyV0t5bWtZMEs5ZXRsNmEybElMRkxLUFRnazFlN1FlREw0OTRrNm1lSmtHakVuX244QUJYcGw2aGpOb3ktdmYzSlJJVXNOWUVvbVhpRnFqeW9Td09ZeDZrVEpOSGVwSkl6LUdB0gGLAkFVX3lxTE5sRjUtejZfQ3BSalI0Mk02MzQ2NExlSVJxY3pYb25aX1F3MzZrNXFoekpIeGFkeGJOWm5aUXBTWkFnX3ZQU1pSWXg4YUVPVFRZXzRuVDd4Q0VMengxcWQzc3gwQ3Z3cmt1Q002TWdIS2JzTnFzRGhMUEQxc0g4dVJ1QVNJY0VyWmxQUkhDXzNzXzZBd1pCMkl6MnIyNGMxSy1Ob2dsdjlQUUJLN2p5cGJKSU44RVY1VnhscjZYY2l6WVJoc3RNODNLU2pMU2w5Q3pBX2I3aG9FUUJqRjNfSzBCTm13Y3pZQTROR1pEUHNUeWk5bG9fN2lwZjVVTTc3TEE4OFJDMmhaWG40dw?oc=5",
+      "title": "South Korea's 2026 inflation accelerates to 2.7%, raises prospects of rate hikes in 2027",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
@@ -817,6 +825,22 @@
     {
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWVBfVFJqcWNIb0FDNk9pNTZFcF9mTVVhMnlHVERhSHJxRG5iZ3F6YjNKMFgzNUFobkdGWnRlaGh2WV9Ycmh2WDkxcm5lUHRyNVdIaGxzaFpWU3pXS1V5Ml9lUTMtaGxzMUdyYkxKLTYwdG9PNlpYUEN0TGQwdHRrWkFJWkE1aVpWVGp3VA?oc=5",
       "title": "Colombia’s Nuclear Energy Study Secures US$5.7 Million in Funding",
+      "important": false,
+      "state": "pending",
+      "reason": "in_retry_queue",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWXNRclRKU0JTeGx4ZFRPUVR6aTI2cmIydXl0aWxhWTBhZktLTGlyWm1DQVNYd0FnUnV2QVdDcTJWaG5RNnBCQy0zVE10eWw0TU5xVkMyNm1aaDVNbXdtT3BTYlBuQW43dU5heGVhUnE0OXpuRHdBMnNmM0F2bS1OeGZyRzJIVzFIYXVhb21R?oc=5",
+      "title": "Russia To Build Small Nuclear Power Plant In Mongolia",
+      "important": false,
+      "state": "pending",
+      "reason": "in_retry_queue",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMlB5Z0NYZFR0eUM4Mi1sLTNmdXRGcThaSWRzSkJZTm54elMxa21LYm9SMDA5X3RuSzhoWVR4cmdHVVh1X3N6YWl6SnVJTXRJdFpZejQ3ak13LVlhMHR4VGZkSU1KOU1haVByamU1cGtBb0Rna1E2M3F0SUdRcDh0aEpoRUN4dDYtOUlHU0p3?oc=5",
+      "title": "Japan's New Attack Submarines Aren't Nuclear, They're Battery Powered",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
@@ -847,22 +871,6 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTVBiTU9TajVuREEta0NPYlZ6cnNIZWF1VDZra2owc1VLR08tVXE4eXVjSDFLTG5JR19LVzV3b2h6TS0zd0k1eUlWQUxLZkdPbmhjU2pVSk9remxkQ25OZlFxdjJvdmZ1dHhNdTBFV1dRNWNjUWllOHUydzNCZVRVNk55Y0pVLWw0UllSN1hUWnZfZw?oc=5",
-      "title": "[딜 리뷰] 바이오드, 34억원 투자 유치…조류인플루엔자 백신 기술이전 앞세워 해외 공략",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQVJUY3pyeUMzcko0cnNiRXZPU2oxVjdXM3RYT2U0a3JJQ2E0VzZMVXFGd1pBaUVhVDJFTl8wakFsbm02d1RIUGlYYnduU3ZreDVnNnZEa3ZjejBLTDFNbWN3eGUxbndBWkNhaXlGQUxnZnZDRVVXR0VGTlhFcnRhZUdnVS15X2VGYndyWEx0cFh1VWM?oc=5",
-      "title": "Egypt’s Economy Eyes Growth of Up to 5.4% in 2027/2028 as Inflation Declines",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORHpGMjU0dWVWYkRYZkFpZjhvUFlmeUxKUWpReU9jSXBFWDdZRG5wOFFBVjdqUWJKSFhPWV9YOGl4TVdwbGdoZl8zdGQ3MDJjQ2QydzRXTWk4a2R6WFF6d1lRdHVTWlFjUkd3bVowaUpJR1ZJcnJPakdlTU1UNzJfNFhjNF9Lc3ltRmdadVM1SmY1Nzdu?oc=5",
       "title": "Spain’s king nominates Feijóo for prime minister after wrapping up political consultations",
       "important": false,
@@ -887,6 +895,14 @@
       "rss_fallback_candidate": false
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY0tTWW1xeWlZeHV4N0ZEbjhsODhQMi1oS2FFZXBVQ2g4SE5vckZSek5NRHVoOWh2YkdZRUotTXNrY2YzVUlvd0hnUnBqSGJmZDBRVnJ4S1lfZVMyUmM1NVBFSHBNWVc3WU9kdXJ4LWxTTFMzblRYUGd2TGdEcDlraWtNaFkzaEc2d3hHSU5CdXVQUWpIYVBzdA?oc=5",
+      "title": "Fears of widening conflict from war in Sudan grow",
+      "important": false,
+      "state": "pending",
+      "reason": "in_retry_queue",
+      "rss_fallback_candidate": false
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWkF5ZGp3UEFvV2ppOUxJVUhNam5yOWxDbUpUdEU2dHZNQ3ZlQVhmUk1xazNiMHA2OEg2UTU3WW1Bb1BwOGw0WndlZGg0XzZxQjdSRGpXbUI1a0d3YkZxT1RieEo3cTJvdEJTYXBlZmV5d3BRdWM4LWpGRDdLS29tQTdHVWlYRVUxaFRaVUFWcDA3WjFqMjg3WUZEMHc?oc=5",
       "title": "Iran's Mediation and the Najaf Religious Authority Saved Iraq from Street War",
       "important": false,
@@ -903,22 +919,6 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb2dEc0FKQnNOaFAwbmJlZTBncl9hSUVMTmtjUEhpV2lYQVlUVjI0UmVyWU1oaHljMnp4dVU2Y3I4d1ZNU2FzM2tzZ1ZwS0ZCVkN1cGhHTHY0c0tBNTA3ZUpDa1JiUU5HZUNPTTVLTENiYjNKc185VWdvbG5tS2p3bWFPbnVxOW5IMkF0enk2NU0zajk1UEtGcHNCS2k?oc=5",
-      "title": "Malaysia’s Nuclear Energy Programme: 2027 Outlook",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWnMwTjVOaWVOVFY2SThkQVhDeG5QRXZNcmZVaW1ueVFrNWtlM2dJUUt3Y0c5bllPTl9YSEhPeEhsYWxaaTNfUG4yaVgydjJIaWFoX1M2WmZKazVKVGVYbTUxa3dVa2diNldjQVltYjEyN09SUUV0SXh2S3ExQklrMmtqVXBzQ2lvNXlJZ0RwMUlpMGtLSGJrcEhTSjhIZw?oc=5",
-      "title": "Meta drops appeal against €25 million fine for Italy election data collection",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTVM3WjBtc01DTXN6UkZib1JPcE9xa1BKUk03aXlMdGljU3hfaTJ1a2p2dzdITWxUVGN3SDh4Tjl1WVNMMWZ2bUs5ZXpiX09lZkpRcVNyRXVmcGJ2a193V2VOVGFHU2swVUI0SjBMWGlkNkY2cS1lbzd6RmhLZkdQdWxsRVhRNS1ZLVNCWTZacTNHQ1FwSEF1ZTVGcXlyZjdG?oc=5",
       "title": "The Machinery of Violence: Arms Transfers and Israel’s War on Gaza",
       "important": false,
@@ -927,8 +927,8 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMldnUW1QekYxR21SN1dWWXFtdnVPdVZNamd0Wm5IeUdaMFZQYjF3M09fcUcxamkyeXFhZU9HQVc4eHprOHQ4Z2lwbVBiend6alRET29DTUJsWHVTN2tqWWRFY0pYZ0VhRVY0RFYxd182ZW5xM0F4WktxdXl5NEhJakFIaFprdHBLM1FfZUhBLVFWUXBfZUFDbW9RRFZNWTFkRFE?oc=5",
-      "title": "Rezaei Says Cuba Strike Reveals US 'Despair' Over Iran War",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUVlmU0ctbUlJUmRCb0lFYUFvQlgydDYwVTFYWmY5Z0ZtdWg2SG9VUnB4V0JvSnJoak9JOV9fWTJ4U2pZSU50WElveHFWalBhdjVBVHFvekVBZThyeU53OC03NUZNeHowY3Y2TFZ0Zlo0Smw3T0htbEJXdmpYUHFacDNvNXV6SDVzWVNqTjUyOXIxRm52dndJNmtJaHZhbk1OVjByMg?oc=5",
+      "title": "Why Kenya's Inflation Rose to 7.7 Percent in 2026 – Report",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
@@ -937,14 +937,6 @@
     {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVVRCWWhBS1ZYSHR3bHJ4Q2VaaEwwRU5wVnpMRjVaYmlrTnlveFpCMzM0b0g3VFpFVHphaDNRYk50OWVzTG1UbWxsTHhraUFLX3NxdlU4eE9BbU5WeTA4QXVTdTBQdXFNVjN2Ukc5eHBnTlhzeWR1MkU1cW00U21VV3pyaFJfcjhPT0VVX0tFRHlMbndzd18tdUY3TGdLWGFTRGhKVmF30gGrAUFVX3lxTFBPMjFrejBvbHNTQ3JkN2c3SjRfNjVQbUNmVi03QUxsTnE2WkVWWEFMd1piMlJkY1F0bzVLSzI5U2JiQW1GZ3JvaVFSdFlPbjlMcVNkR3Iyem92MThYclNiY3JEZGktakkwUHp0bzZjWjlfa2VjT2dlazlOM05NVkhsR21nNkVKOGpKVWhWdlVKZmpTWTlURm14OTlJalNTYkV3anBjODRfSTJ5MA?oc=5",
       "title": "Fears of a wider war grow as fighting escalates along the Sudan-Ethiopia border - ABC News",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZjZqTVpOTnNSVWQ4bmFpb3E2MWpjcTlkc0EtMUxEMU80eGZjNHFOUUpYQmJyamVVX2ZyYU5jaUxNTDhHaDkycXpKbThTZ1dKTkpya2R3cXlZMUh0M2N4QVpIal9NeXlmbXFLX3RmZVVvMzAzcldvNEVrYnFIRk92N0xpRWt6Mm1TazEyUU0yc1BjT1ItZzlLQnVjU254RmdJZF9kZTBn?oc=5",
-      "title": "Sudan Accuses Ethiopia of Backing Gallabat RSF Attack, Calls It Declaration of War",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
@@ -975,14 +967,6 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTVpoblZYako3RGFwQ2hSMV95MkVtSWVBSHMzZkQzeXEyTUw4QUJrczdJaExYbVBLYjM0aFRyY1Q2LUpFT2JBaEkwMWk4aUY1Y1pXN19qTVZOZkR2TmNMMFVhUG9tanUzZ1Q4MTJxbW1UOWdPc1lUWDlhN1NZUm1Vei1pc092SmJkM0pkcUk2VlhaRl83YTI1U3R5QUlZdVVvcHRPOTlTVzM?oc=5",
-      "title": "Saudi Arabia clears way for Pakistan-GCC free trade agreement",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3VmLV80M1NyY3lIY19ZbXVpZ09hakpUX1lOeTZkTnljNGVqU1J2T3gwdW9Vd1JodE1kMksxWXdXNXc5b2hjaWkxU080dmZrb1Y1U3ZyRE51UG41NnJ2T3lFMXpzNXZEU25QWFJ1LWsyY0N6U1dUb0Q0eTQ4UnByMXBlM1dUM2w5WU11UjFJUUZxOUVmQnFMakMzR1lBWUhsSXlKYm5iZC1mUQ?oc=5",
       "title": "Egypt’s Expanding Grip on Sudan and the Politics of a Regional Proxy War",
       "important": false,
@@ -1000,23 +984,7 @@
     },
     {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM0hON2xoTTUyQkFPbURkQjdPMzlUVHpRQURJanNpaVNJT1g0S0dudzNZam52MU5lT1pGU0VhMUZmVjBMR2V2NDQzZDRxYUd1WXE0eWNlMVpqXy1JZUdRTmpWQ2ZYMDBoelNhMHpHa1NLajdMeXJRTUU5eW90Ymh2UVZ0N0daMEFDc3VrbmxUbjRhcVpEc3FUcGxyVVptYWo4d3BlQTgwLWJiWV95?oc=5",
-      "title": "Türkiye sets inflation, growth and trade as 2027 economic priorities",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcmtBR1ZfLTV3SGhWdkNEUVNRMUNNRjE3QVRrQ0J2TzlIajNaU1ZxcW1GeHlhaG0xMkpxdmw2WUZDckZvYlhjWUYwVzlWWHpXS0xzY2hCSEtra2RhV1N4UkpqbDd2R3RaZ3JDN0h1MUJrNzQycUoyUkdvWWU1MEJnXzhaMV9aYm1Od2xaWmRNQjRKN1dJYUJBbE1oWnhxWEJZdTFzMmdHRlpjaTI0cUE?oc=5",
-      "title": "PM Shehbaz welcomes Saudi cabinet's nod for Pakistan-GCC free trade agreement",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcTVUNWNRTHdqQUFPR1Y5RFhsRGpLZFRiamp4blBNd0FxbVIyN2Nvc1oyejNqaGlKT1pqUTlXSjRGOWNzTXNjaHZjU0Z0aTB4ZWJWaXVaVVdIdjBaUVVMcFp4Y05Va2tvazgtWmtLNUY3ZWIyQzBIVWNnS0N1S1hHTkktaWhGbmNLRzlHb1BNa0NoTWI0bnA2cWpRTE45SDhhM2xyS0kwWlFHQzFnazhz?oc=5",
-      "title": "Nuclear Power in the Philippines: 2027 Outlook",
+      "title": "Türkiye sets inflation, growth and trade as 2027 economic priorities | Turkey Economy News",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
@@ -1031,24 +999,24 @@
       "rss_fallback_candidate": false
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc2FQWjJKU3g0UGVuZHpRd1JkWEtvcFR1em53WGhqVkFUZDlGVUo4MGxzanUxTW5tVVhXbjY0WWd1eDI1elpsd1dsRWlFY0ltRkVmdXFodjdEdFJHVng5bk9rNEYzck5EaTR0WTQ2VGlmZFBsSkpJVERtY011Ynl2OHgtMXVkSzZReXAzYm5nLTNjVWtZYmdhLVJ2TllacXBNLVB0bzNDQjJucUJjeW1ZbQ?oc=5",
+      "title": "Brazil's top court justice denies request to lower ex-President Bolsonaro's sentence",
+      "important": false,
+      "state": "pending",
+      "reason": "in_retry_queue",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWDF3R0NCMTZFRWFkQ2tlcFJ4c0xFSUJMdUo1M2VhTmRlajNaZU5CSHlUNElPTzB2M2NET05wSEdrZFVvOVg3eFJsRjZLTmhFTG9sSmFUS0tHWmo5ZjFQMDJOaHhObUo4MnlIOFJ1VjFxRXRSSjFXdVFjZ3UwR1Q2YWZhZG5MaEVUTnlERnlFZmRVczhlZWpqX1NEM01ySGZTRTJ1c0RnMFBWZ0Y2WkZRa3B3?oc=5",
+      "title": "India Targets 100 GW Nuclear Power Capacity by 2047; Current Capacity Stands at 8.78 GW",
+      "important": false,
+      "state": "pending",
+      "reason": "in_retry_queue",
+      "rss_fallback_candidate": false
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU3cxM3htakQ5aERoSXc0eUVubWxNLVBYRGh4NW1JbWVEbjdwUGpTd0lhV3Q1eW9Qc200dGZzUXVwQXdTbTFwcHgxUm5nSTJCbmRhdFZNdWh1dHhHZjRfRkM1MjNQeEhXcTF0TVJpMmlUdWoxYV93M3VXT25idGJKTlRXOGh0d2ROTHlFeXZzMTlia1gyLVZPZ1psTkFjUFp6ZGNQX2hoSk03NWhlbXlPU2hzUQ?oc=5",
       "title": "Pakistan announces major cut in industrial power tariff to boost exports",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNekpqMU02QUxiQmJHNzRPWEIwcmVkck5HT0gxalFWVUtpZVBQdGRJWUJWRGNnalh3RGY5Q2FKdnBWd2J2YWNUaUZkdVNJcnJLYW85cFRvZV9ET1h6YlhmOFBzUzhieTNSMVROSU9XX3MzNUszbUFpOUc1ZDlGeWVDTWpuZVdHbktaN2ZOcDdMZGE5V3NYUkRFOTVBZzNERmNIUFJiRk9hQnFfRDRYVHpVU2s2SQ?oc=5",
-      "title": "South Korea extends election commission probe until Feb. 3",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdGtRWEM5TlZYb1RQUWdOcW5xNk9sTUpXU000eEhWYlYtM3RRcEhjTy03M0FwS0U3ZUpkdGFhYXZETVYycnB6ZlNiUDNNTXVBNG1xSzhwWFExRlMxMjFRTTFYa3pnUFdJcDExdlhyLVJET0p0UjgyZ3A1NmR5VEJoNTVMdmxmWkNoR0hQZXl1RUItMUc0bUJ3a21feHVnbkNvMFZJUC1hRmFwbWRHSkhwQmZVODQ?oc=5",
-      "title": "US case for Cuba strike echoes the Iraq war, ambassador tells Euronews",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
@@ -1087,8 +1055,8 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOU5ScHpaalhGRlVudTN2RVlKVHRtcm03czhmc251WlRZU0V6VUEzMnR4WFc5TE8zU1pzRmxuM3FDQWtUN3ZEdTBZc285R1J6NW10TmdURTRwY3JncnBhSzJqWkkxeXoxenNBRmtjQU5GVVd0MmRSVUZMOEdUaHZmNVQ5Vks4dXdHdWJwUHFMNmF5Z0xqQ3ItdDRBdkNaTGlNNHpmcEt5Z0Zhb0oyOXd0ZElFMVY1aHk30gG-AUFVX3lxTE5LZ202cVBXWnhfZUlPU1ZFR3BKb05VVnptOHNYR1EtYWxYbU9DT2g5dHRWNV9KcG04T0c3NkFWWEtmeGlUSzhVVHBvTmIxWWtGWGRsbzhEcExSY2toQmFqdlI4NkhHQVJpbnpScEVLNnJ1elRhVkhkOHNtNmh3TGdnZGRVa0lyaFN4R2Jxb2NjcjRyMTFTMkhoRWptQ3NrTVV2TUY5d1lmUkk4LTV6TzhyQmM4dk9WX3dwcFROWlE?oc=5",
-      "title": "Brazil’s top court justice denies request to lower ex-President Bolsonaro’s sentence",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONDJaM0c4cTU0dXlRemNYb25sRGo0cnY4UWxpVTdJSmdaQ0o4YVhwaWY3NlFvTnNQVXhSUWhTWmZ2QmFUMVBwb2JvcERKNTFyUXladmRMdldhc1gxYlc5dGVFUUhfVHVlZzlINjdjNzJYZjM0enV1dzY2Z2xkVzVBV3BTQnZ3eEJDSWJ3SEw4R3J6SnEtVHhibjVsal9Rbk1nSzc0RlhSMHVydi1GUWhRVm1TblFFSUJU?oc=5",
+      "title": "Pakistan, ADB sign $468 million in loans for flood protection and irrigation",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
@@ -1103,16 +1071,8 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYzktOWZZdkozbzdvVFE4Z0hyU0lvLWFrRm9qYUV6VElfS3pNLUJzam5uTWpON3ltM0hzcm9EanM4N1hBc0RBNUtkNXVpWUtpaUNPbmJHcjNfb0ZQYWEybWk3QzJrbVBfVlh2N2R0MXladzc2WUl4cGgwZndFMUJGTURhcmo0aGctU0FGYTJYN3RPSXNEQ0RWRy1zYjFVZlFPc2x6WWN0YnNEVjdxVHMybS1kODhCQTMtX09fdw?oc=5",
-      "title": "Prime Minister Le Minh Hung receives leaders of two corporations, promoting Vietnam-China economic cooperation.",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXNNak9lY2lGUFJiT0FpN3Z4RWx6eHhlVkFuTUNHMWwxU3F6b1JES2REbGVfdXpXdnRGdEt2T3pvY0dvYXFPNy1mVVNzcERBRWpid2lOdkZBX3o4Tk1BM2NWOFg4NU5nWHN1eG5aYmNCOFRGcVkwT0c2dTduZkJyYTdCeGRQdVRpTjJ5TWM0eE9sQWxzNmJIdXNRLUJ4Y0c4d1duRkZNaENwZnlaT2tzOEk4bW01NWhzUG94d1pn?oc=5",
-      "title": "Lebanon GDP to Contract 8% in 2026 Amid Regional War",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVU52WG5LNzZVcVFaM25qYkZZSzdYYlJPTHQ5dzQzQkxxeDFKakNWMXlMb1F6bFhUZ092UUNpeEV4ZE1NTXpSeHJ3VjFNdmFaUlhUaDFCWHQ1dG5Zd2NWMWFOc1lXbW10OGxWZXBtNVNMX2RUQVpUZkFyZHIzd2xFdmZVQjdMdWJZWW4waUhIUUR4UVNRa296X2MtZXZlcUtvNkpTcmFZSk1KU2c1cXhMN2ZDTC1FVmpzTjh3?oc=5",
+      "title": "Türkiye marks historic firsts in defense, space, artificial intelligence in 2026",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
@@ -1127,24 +1087,8 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZjFTT3dRdTRhbW0wWUF2aHlVWlVEUlliM08tZUgwcjlKd1B1UEw4Y1lhQ2VoLWdmMmtoc3RoQVhwbko3ZmkyaTFJYTBaRUxLOUhUcDQzYXdxY3BFOFotWTF2VFI1WWtpTThoY1VmbGZKTWc4TG1JWU5HODN5Qk5YcE1KQ3U1b3JjRWRVbzFZbTB0ZVdBb0pDYjFrcmF1WWVlTDYzbGYyLVhId3FjNDRkVEhIa2lGWkZRWWdCQ1lZdE4?oc=5",
-      "title": "Brazil Economy 2027: Inflation, Interest Rates and Fiscal Policy Shape Growth Prospects",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLUZKN0o1ckY2TEIwNVV2V2FUZFBFWHVWZnd3SG1Ob2NGQXNzWFVEZ2NnRG5zWXFXR2p6a3VGSmQ2UllucHdYNGFyNHZnMGNpVWdCMnVOMTBjTzF0VTFSQjFoSUYxQnl0a0o5aEI3TDdOVmVmY2tkbERXZnlNMmx1VWZZRTRYQXVJd2hHd0laLThDX1A4RF9iMUtCOEFmTW5lV3hlMXVCc1ROZTNGaUdsaHo0bzN3VlowWUlaQmhaUi1Gdw?oc=5",
-      "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
-      "important": false,
-      "state": "pending",
-      "reason": "in_retry_queue",
-      "rss_fallback_candidate": false
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQXzVOV1NqUnFFRmNpTUxKUGhfRDd0S3JLWlExTmNMRWhzclFWZDNtSHZsQmMtOWtnamxYMmRpVE1idVFOTTI0NzgyUnNWNVZrR2hQRU85X0tGa1o1Zk1SUEp3ZFJhbWRtRXVQSnpWbFFhU1ZQYUsybkV6VW40c3ZsX2ViTWlHaXk5NHI0Qzl2SmV6ZzBRamRxa3Q4VUFiRHkta1FkdzA5eTJiMW5jckh6Q2VmY0NhLUI5c0pRSmpnYV93UQ?oc=5",
-      "title": "Egypt’s Foreign Minister Meets with Syrian President in Damascus, conveys Sisi’s greetings to Al Sharaa",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObWpEUXlxU2NnazFhUDVsVXZmQ0NvQXkwdWNyU1R0bUEyMDEzWU0wRnZWRUhPOGx3QWVNRU5tUmdoUXowbmtBbVpaVFRjTUNQYXc4ZDhleGRRbXB2SVRKSkd4SHVPQVR6SFpEbXZCc1RKOF9lYS11MTlfcFpGZVhqdGtsWkxvMEtGSVBvV2NBNGRWdk9oOEdsWlNxSmF4UjZQLXFYZjZrMk5nZzNGR2w3T0lHTThkRUlCbXFQUDQ2TmQwUQ?oc=5",
+      "title": "Early presidential elections proposed in Kazakhstan’s parliament",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
@@ -1159,16 +1103,24 @@
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdjhNQ0p2TE1WRG9OcXZ0Nl9DYzBMVktEbmpUZ3B3TnF3Y1AzeUFheFZyY3dvNlBuazhBWXNqRUVhX0p2NUtFVWo0ZW9wTl9WSG5LYlVYN2NzbDN0X3ZvSTNvYV9DSXdRU0VzcC1URGR0QmYybDBicmlJSDN0OFEwNnV4Qnd6MW44cV92UHpFZ1pKeklPSXRvbjUwOGppWUVKbjBNcVJjc3Y5ME9KMmNHVGY0SGRxaDRWR0JCVVhWWEZqZ0c1Y3c?oc=5",
-      "title": "China 2027 Tariff Adjustments and What They Mean for Inudustry",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMTdDMGc4bDNLd2xXOU5xY0FFbTR5alJaai1oaERWdmViRXVHQlZGNHJydWwycEtVRGVzanZnMGcxRmxMeEtHQ3ItMng5M1J4bGhmR2ljN2hEVl9JSFZlVnFnSmxEWEFmVnVKUG9XVVg3YjRhZ0R5NTBuQmZOSE01dnA5NTZfRm50UUVQcXdjbUEzVDRhVjJUdXFwRjU2Wk9RZ1Y2X0JYZ0FyMXBqcXQ2b0pQLWNFekFzTy0tbzJwRG5hWDh6?oc=5",
+      "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
       "rss_fallback_candidate": false
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTkZ4NllCcnN5aEtLU3VnMDZwRHFzWGhrZXdRUmM5SS1vVTVLUkxUVV9fc0gyejlvdlhoaWRwaFo1cEdjSDREX3dsbjYzQlQxajVWX090Y0lKYlk3TEVGZS0xMTh6OTRxU1ZKT1Nwcko5VjFaZ2VrZHdHUFAyVXpCZElRT0YwRm5yQlZiRDhwR2VJYXBHRWF4SlhXc25Tc0puR3Z1RlRVanNWVzZiMXBKWklqejRWX001MGxLV1Byb3J3azhvUFHSAcsBQVVfeXFMUEd5dHQtR2h1TzNkWFU0WHIyNmlJVkx4cTBpYUYzU0J1V0tzX3FnNlRVcmxJdTdtb0dBMFdvRXFqMWs1ajVOanFwRGdZMEhzZkFVNTN1QWxoSjdDRHQyd01PcnVNYVJRUjAtTFhJWElTSGZOajRfV2lzUEVTMC1oenQzR2RsNGVUSHlNWkZyQ0NwUnk2bktJR2hrUTZ2NWtibU5YMVZVcWtrd0VyZXJLWlh2RXV5ajZzUUI5QVNhb0NvS1YyT21IeFhGNUE?oc=5",
-      "title": "Malaysia’s king says ministers to resume duties, government to stay until parliament dissolved",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORThkbE9uTUlaeEQ5elJpX25UVkM1cXRYZDVHNFdxZUF2M0VkVTZLQXRMV2FJMzNkTTJQaHF1SlcwejgzTkstQm96ajg0eTgwdndTMXBWVW9IN0ZQTW45c0RwaEZoZl9FcUlCaGdwbVpNdi02RDJPT25idHl5T1pJdWpvSmJPZXp6UE52UW1CUVY5YmZhUklCS1NTQTN4Q2J5ZGZZa2VrR0hRTjVFRklURzhxRnRDQS1yRE9QT2tLSm81NFR3VXc?oc=5",
+      "title": "Pakistan textile exporters target $25 billion in exports by 2029 after power tariff cut",
+      "important": false,
+      "state": "pending",
+      "reason": "in_retry_queue",
+      "rss_fallback_candidate": false
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdjhNQ0p2TE1WRG9OcXZ0Nl9DYzBMVktEbmpUZ3B3TnF3Y1AzeUFheFZyY3dvNlBuazhBWXNqRUVhX0p2NUtFVWo0ZW9wTl9WSG5LYlVYN2NzbDN0X3ZvSTNvYV9DSXdRU0VzcC1URGR0QmYybDBicmlJSDN0OFEwNnV4Qnd6MW44cV92UHpFZ1pKeklPSXRvbjUwOGppWUVKbjBNcVJjc3Y5ME9KMmNHVGY0SGRxaDRWR0JCVVhWWEZqZ0c1Y3c?oc=5",
+      "title": "China 2027 Tariff Adjustments and What They Mean for Inudustry",
       "important": false,
       "state": "pending",
       "reason": "in_retry_queue",
